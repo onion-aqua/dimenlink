@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="world_local_clock">World time · %1$s</string>
+    <string name="world_activity_hint">Someone is here</string>
+    <string name="world_activity_marker">%1$s ·</string>
+    <string name="world_activity_accessibility">%1$s, signs of activity</string>
+    <string name="world_clock_settings">World time settings</string>
+    <string name="world_timezone">Select time zone</string>
+    <string name="world_clock_zone_value">Time zone · %1$s</string>
+    <string name="world_clock_follow">Follow world clock</string>
+    <string name="world_clock_fixed">Set test time</string>
+    <string name="world_clock_pick_date">Select date · %1$s</string>
+    <string name="world_clock_pick_time">Select time · %1$s</string>
+    <string name="world_hide_activity">Hide map activity hints</string>
+    <string name="world_show_activity">Show map activity hints</string>
+    <string name="world_clock_apply">Apply</string>
+</resources>

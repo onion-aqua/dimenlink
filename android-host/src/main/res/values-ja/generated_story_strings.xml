@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="generated_story_title">AI ストーリー</string>
+    <string name="generated_story_import">ストーリーパックを読み込む</string>
+    <string name="generated_story_empty">.campusstory パックを読み込むと、ここで再生できます。</string>
+    <string name="generated_story_revision_count">%1$d バージョン</string>
+    <string name="generated_story_voice_ready">音声あり · %1$d 行</string>
+    <string name="generated_story_subtitles">字幕のみ</string>
+    <string name="generated_story_imported">読み込み %1$s</string>
+    <string name="generated_story_play">再生</string>
+    <string name="generated_story_resume">続きから再生</string>
+    <string name="generated_story_versions">読み込んだバージョン</string>
+    <string name="generated_story_selected">選択中</string>
+    <string name="generated_story_delete">このバージョンを削除</string>
+    <string name="generated_story_playing">再生中</string>
+    <string name="generated_story_completed">再生済み</string>
+    <string name="generated_story_progress">進行状況 %1$s</string>
+    <string name="generated_story_not_started">未再生</string>
+    <string name="generated_story_delete_confirm">「%1$s」のローカル版 %2$s を削除しますか？</string>
+    <string name="generated_story_importing">パックを読み込み、確認しています…</string>
+    <string name="generated_story_deleting">バージョンを削除しています…</string>
+    <string name="generated_story_import_failed">読み込みに失敗しました。%1$s</string>
+    <string name="generated_story_store_failed">ストーリーライブラリを利用できません。%1$s</string>
+    <string name="generated_story_load_failed">ストーリーを再生できません。%1$s</string>
+    <string name="generated_story_deleted">選択したローカル版を削除しました。</string>
+    <string name="generated_story_importing_done">ストーリーパックを読み込みました。</string>
+</resources>

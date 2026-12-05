@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="story_generation_open">ストーリーを生成</string>
+    <string name="story_generation_no_options">利用できる登場人物または場所がありません。</string>
+    <string name="story_generation_failed_code">%1$s（%2$s）</string>
+    <string name="story_generation_synopsis">あらすじ</string>
+    <string name="story_generation_synopsis_hint">例：放課後、清夏は校庭でトレーナーに会い、次の公演について話す。</string>
+    <string name="story_generation_synopsis_required">あらすじを入力してください。</string>
+    <string name="story_generation_cast">登場人物</string>
+    <string name="story_generation_cast_outfit">%1$s · %2$s</string>
+    <string name="story_generation_cast_required">登場人物を一人以上追加してください。</string>
+    <string name="story_generation_add_actor">登場人物を追加</string>
+    <string name="story_generation_remove_actor">登場人物を外す</string>
+    <string name="story_generation_outfit">衣装を選択</string>
+    <string name="story_generation_place">場所</string>
+    <string name="story_generation_place_value">場所 · %1$s</string>
+    <string name="story_generation_time">時間帯</string>
+    <string name="story_generation_time_value">時間帯 · %1$s</string>
+    <string name="story_generation_noon">昼</string>
+    <string name="story_generation_language">言語設定</string>
+    <string name="story_generation_submit">生成する</string>
+    <string name="story_generation_running">ストーリーを生成し、演出素材を確認しています…</string>
+    <string name="story_generation_preparing_voice">ストーリーの音声を準備しています…</string>
+    <string name="story_generation_failed">生成に失敗しました。もう一度試してください。</string>
+    <string name="story_generation_ready">ストーリーを再生できます。</string>
+    <string name="story_generation_chat_model_required">チャットの設定で会話モデルを設定し、有効にしてください。</string>
+    <string name="story_generation_chat_model_unauthorized">有効な会話モデルの認証に失敗しました。チャットのモデル設定を確認してください。</string>
+    <string name="story_generation_shortened">生成を終了し、再生できる部分を保存しました。</string>
+</resources>

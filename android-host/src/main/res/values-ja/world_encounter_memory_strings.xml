@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="world_encounter_card_title">偶然の出会い</string>
+    <string name="world_encounter_card_detail">%1$s · %2$s</string>
+    <string name="world_encounter_card_saved">保存済み</string>
+    <string name="world_encounter_card_pending">同期待ち</string>
+    <string name="world_encounter_show_lines">会話を開く</string>
+    <string name="world_encounter_hide_lines">会話を閉じる</string>
+    <string name="world_encounter_no_lines">この出会いの会話は保存されていません。</string>
+</resources>

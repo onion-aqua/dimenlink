@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="chat_stickers">Stickers</string>
+    <string name="chat_stickers_close">Close stickers</string>
+    <string name="chat_sticker_message">Sent a sticker (%1$s)</string>
+</resources>

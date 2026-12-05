@@ -1,0 +1,24 @@
+<resources>
+    <string name="life_proposal_waiting">待ち合わせ場所で待っています</string>
+    <string name="life_proposal_checked_in">待ち合わせ場所に到着しました</string>
+    <string name="life_proposal_missed">相手は待っていましたが、あなたは来ませんでした</string>
+    <string name="life_proposal_unavailable">相手は来られませんでした</string>
+    <string name="life_event_durability_enable">有効なワールドイベントを復元</string>
+    <string name="life_no_contact_enable">しばらく交流がないときに連絡</string>
+    <string name="life_message_saved">会話にメッセージを保存済み</string>
+    <string name="life_world_contact_enable">ワールドでの活動に合わせて連絡</string>
+    <string name="life_appointment_enable">待ち合わせの予約</string>
+    <string name="life_appointment_place">待ち合わせ場所</string>
+    <string name="life_appointment_contact_only">連絡のリマインダーのみ</string>
+    <string name="life_appointment_conflict">未来の時刻を選び、キャラクターの予定と場所の定員を確認してください。</string>
+    <string name="life_proposal_enable">AIからのお誘い</string>
+    <string name="life_multi_appointment_enable">複数の予約</string>
+    <string name="life_proposal_confirmed">確定済み</string>
+    <string name="life_proposal_cancelled">辞退・取消済み</string>
+    <string name="life_proposal_completed">完了</string>
+    <string name="life_proposal_expired">期限切れ</string>
+    <string name="life_proposal_pending">確認待ち</string>
+    <string name="life_proposal_accept">承認</string>
+    <string name="life_proposal_edit">編集</string>
+    <string name="life_proposal_reject">辞退</string>
+</resources>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="narrative_archive">剧情档案</string>
+    <string name="narrative_empty">目前没有可查看的剧情。</string>
+    <string name="narrative_completed">已完成</string>
+    <string name="narrative_accept">接受邀请</string>
+    <string name="narrative_modify">修改约定</string>
+    <string name="narrative_decline">拒绝</string>
+    <string name="narrative_later">稍后决定</string>
+    <string name="narrative_enter">进入场景</string>
+    <string name="narrative_explain">在聊天中说明</string>
+    <string name="narrative_continue">继续</string>
+    <string name="narrative_choice_unavailable">这个剧情选项目前不可用。</string>
+    <string name="narrative_enabled">动态剧情导演</string>
+    <string name="narrative_planning">付费 AI 剧情规划</string>
+    <string name="narrative_available">可参与</string>
+    <string name="narrative_booked">已预约</string>
+    <string name="narrative_underway">进行中</string>
+    <string name="narrative_expired">已过期</string>
+    <string name="narrative_closed">已结束</string>
+    <string name="narrative_reconfirm_notice">原约定已失效，请重新确认时间。</string>
+    <string name="narrative_reconfirm">重新确认约定</string>
+    <string name="narrative_discussion_recorded">已记录聊天</string>
+    <string name="narrative_before_message_actions">到此消息为止，撤销同条消息后的剧情操作</string>
+    <string name="narrative_details">查看剧情详情</string>
+    <string name="narrative_details_empty">此分支暂无可查看的剧情记录。</string>
+    <string name="narrative_player">你</string>
+    <string name="narrative_sources">证据与来源</string>
+    <string name="narrative_source_encounter">已实播的偶遇</string>
+    <string name="narrative_source_chat">已完成的聊天</string>
+    <string name="narrative_source_world">公开世界活动</string>
+    <string name="narrative_source_appointment">原预约</string>
+    <string name="narrative_close_details">关闭</string>
+    <string name="narrative_performance_receipts">动作与表情回执 %1$d 条</string>
+</resources>

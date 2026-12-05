@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="presentation_loading_scene">正在进入场景…</string>
+    <string name="presentation_loading_story">正在准备剧情演出…</string>
+</resources>

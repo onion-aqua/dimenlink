@@ -1,0 +1,8 @@
+<resources>
+    <style name="HostLight" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+    <style name="HostDark" parent="HostDarkBase">
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+</resources>

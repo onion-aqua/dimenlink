@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="group_info_title">Chat info</string>
+    <string name="group_info_members">Group members</string>
+    <string name="group_info_invite">Invite</string>
+    <string name="group_info_remove">Remove</string>
+    <string name="group_info_remark">Group alias</string>
+    <string name="group_info_announcement">Announcement</string>
+    <string name="group_info_manage">Manage group</string>
+    <string name="group_info_rules_summary">Rules and replies</string>
+    <string name="group_info_history">Search chat history</string>
+    <string name="group_info_unset">Not set</string>
+    <string name="group_tts_auto">Read group replies aloud</string>
+    <string name="group_tts_language">Group TTS language</string>
+    <string name="group_avatar_restore">Use member portraits</string>
+    <string name="group_history_continue_prompt">Continue from the selected message and keep the existing chat history.</string>
+    <string name="group_history_continue_message">Continue the conversation from this message</string>
+</resources>

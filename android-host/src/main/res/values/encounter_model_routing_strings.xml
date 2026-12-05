@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="encounter_route_title">偶遇模型路由</string>
+    <string name="encounter_route_enable">启用智能模型路由</string>
+    <string name="encounter_route_fallback">失败时允许重试当前默认模型</string>
+    <string name="encounter_route_probe">选择槽位并测试 Beat v1</string>
+    <string name="encounter_route_auto">自动判断</string>
+    <string name="encounter_route_current">当前默认模型</string>
+    <string name="encounter_route_override">偶遇档位覆盖 · %1$s</string>
+    <string name="encounter_route_verified">已验证 Beat v1</string>
+    <string name="encounter_route_unverified">需验证 Beat v1</string>
+    <string name="encounter_route_slot_required">请先保存一个 AI 服务槽位。</string>
+    <string name="encounter_route_canon">偶遇中检索原作知识</string>
+    <string name="encounter_local_opening">使用本机开场候选</string>
+    <string name="encounter_emotion_v2">连续情绪演出</string>
+    <string name="encounter_group_enabled">两人同场偶遇</string>
+    <string name="encounter_group_memory_enabled">多人偶遇独立记忆</string>
+    <string name="encounter_npc_relationship_enabled">角色之间的动态关系</string>
+</resources>

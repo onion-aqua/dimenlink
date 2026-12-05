@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="profile_encounter_locations">会える場所</string>
+    <string name="profile_activity">現在の公開アクティビティ</string>
+    <string name="profile_relationships">人物関係</string>
+    <string name="profile_chat_available">チャット</string>
+    <string name="profile_voice_available">音声</string>
+    <string name="profile_encounter_available">出会い</string>
+    <plurals name="map_confirmed_bookings">
+        <item quantity="other">確定済みの約束 %1$d 件</item>
+    </plurals>
+</resources>

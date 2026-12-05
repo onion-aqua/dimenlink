@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="encounter_history_title">Conversation history</string>
+    <string name="encounter_history_empty">No conversation history yet</string>
+    <string name="encounter_history_timeline">Conversation timeline</string>
+    <string name="encounter_history_you">You</string>
+    <string name="encounter_history_character">Character</string>
+    <string name="encounter_history_favorite">Favorite this exchange</string>
+    <string name="encounter_history_unfavorite">Unfavorite this exchange</string>
+    <string name="encounter_present">People here</string>
+    <string name="encounter_empty">Free exploration</string>
+    <string name="encounter_actor_failed">Character unavailable</string>
+    <string name="encounter_actor_unavailable">Unavailable</string>
+    <string name="encounter_actor_busy">Busy</string>
+    <string name="encounter_talk">Talk</string>
+    <string name="encounter_actor_select">View</string>
+    <string name="encounter_actor_action">%1$s · %2$s</string>
+    <string name="encounter_coach">Dance Coach</string>
+    <string name="encounter_preparing">Preparing…</string>
+    <string name="encounter_generating">Preparing a reply…</string>
+    <string name="encounter_playing">Playing</string>
+    <string name="encounter_reply">What would you like to say?</string>
+    <string name="encounter_partner_depart">Ask %1$s to step out</string>
+    <string name="encounter_partner_return">Invite %1$s back</string>
+    <string name="encounter_roster_updating">Updating who’s here…</string>
+    <string name="encounter_roster_failed">The seating change failed. Try again.</string>
+    <string name="encounter_generation_failed">Couldn’t generate a reply. Try again.</string>
+    <string name="encounter_playback_failed">Playback interrupted. Try again.</string>
+    <string name="encounter_ending">Ending encounter…</string>
+    <string name="encounter_hint">Say something</string>
+    <string name="encounter_send">Send</string>
+    <string name="encounter_retry">Retry</string>
+    <string name="encounter_end">End</string>
+    <string name="encounter_ground">School grounds</string>
+    <string name="encounter_timezone">World time zone</string>
+    <string name="encounter_timezone_hint">Enter a time zone, such as Asia/Tokyo</string>
+    <string name="encounter_timezone_error">Invalid time zone</string>
+    <string name="encounter_presence_hint">Someone is nearby</string>
+    <string name="encounter_debug_clock">World time (debug)</string>
+    <string name="encounter_debug_clock_hint">Enter local time, such as 2026-11-27T16:30. Clear to use the current time.</string>
+    <string name="encounter_debug_clock_error">Invalid date and time</string>
+</resources>

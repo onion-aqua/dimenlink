@@ -1,0 +1,35 @@
+pluginManagement {
+    repositories {
+        google()
+        mavenCentral()
+        gradlePluginPortal()
+    }
+}
+
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.PREFER_SETTINGS)
+    repositories {
+        google()
+        mavenCentral()
+        exclusiveContent {
+            forRepository {
+                ivy {
+                    name = 'sherpaReleases'
+                    url = uri('https://github.com/k2-fsa/sherpa-onnx/releases/download')
+                    patternLayout { artifact 'v[revision]/[module]-[revision].[ext]' }
+                    metadataSources { artifact() }
+                }
+            }
+            filter { includeModule 'com.k2fsa', 'sherpa-onnx' }
+        }
+    }
+}
+
+rootProject.name = 'DimenLink'
+include ':android-host'
+
+def unityExport = providers.gradleProperty('unityExport').orNull
+if (unityExport) {
+    include ':unityLibrary'
+    project(':unityLibrary').projectDir = new File(file(unityExport), 'unityLibrary')
+}

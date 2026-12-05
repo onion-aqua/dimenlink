@@ -1,0 +1,4 @@
+<resources>
+    <string name="presentation_content_required">This build needs a Unity content package to open 3D scenes.</string>
+    <string name="local_asr_content_required">The local speech recognition engine is not included in this build.</string>
+</resources>

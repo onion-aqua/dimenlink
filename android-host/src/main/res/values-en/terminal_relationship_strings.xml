@@ -1,0 +1,35 @@
+<resources>
+    <string name="terminal_title">Linux Terminal</string>
+    <string name="terminal_retry">Reconnect</string>
+    <string name="terminal_connecting">Connecting to Termux…</string>
+    <string name="terminal_connected">Connected to Termux</string>
+    <string name="terminal_unavailable">Run the setup command from Linux Environment in Termux, then reconnect.</string>
+    <string name="terminal_closed">Session ended. Reconnect to start a new shell.</string>
+    <string name="relationship_title">Character Relationships</string>
+    <string name="relationship_settings_hint">Browse and edit relationships in this world</string>
+    <string name="relationship_select">Select character</string>
+    <string name="relationship_center">Fit to screen</string>
+    <string name="relationship_add_node">Add character</string>
+    <string name="relationship_add_edge">Add relationship</string>
+    <string name="relationship_target">Select relationship target</string>
+    <string name="relationship_name">Character name</string>
+    <string name="relationship_label">Relationship description</string>
+    <string name="relationship_address">Form of address (optional)</string>
+    <string name="relationship_save">Save</string>
+    <string name="relationship_remove">Remove link</string>
+    <string name="relationship_required">This field is required</string>
+    <string name="relationship_save_error">Could not load or save relationships</string>
+    <string name="relationship_graph_hint">Relationship map. Tap a character, pinch to zoom, or drag to pan.</string>
+    <string name="relationship_add_menu">Add character or relationship</string>
+    <string name="relationship_duplicate_edge">A link in this direction already exists</string>
+    <string name="relationship_drag_hint">Tap a portrait to highlight its direct links or an empty area to clear the highlight. Tap a small portrait at the screen edge to find that character. Drag a portrait to move it, drag the background to pan, and pinch to zoom. Tap a link label to edit. Hold an endpoint and slide to choose among nearby endpoints. Hold an empty area to add a card, or hold a portrait to create a link.</string>
+    <string name="relationship_pick_card">Choose a character card to add.</string>
+    <string name="relationship_all_added">All cards are on the map. Create or import another in Character Cards.</string>
+    <string name="relationship_already_added">%1$s · On map</string>
+    <string name="relationship_cards_error">Could not load cards. Reopen to retry.</string>
+    <string name="relationship_from_target">Create a link from %1$s · Choose a character</string>
+    <string name="relationship_port_candidate">%1$s · %2$d/%3$d</string>
+    <string name="relationship_port_choose">Keep holding and slide up, down, left, or right to choose an endpoint</string>
+    <string name="relationship_port_choose_horizontal">Slide left or right to choose, then pull up or down to drag the endpoint</string>
+    <string name="relationship_port_choose_vertical">Slide up or down to choose, then pull left or right to drag the endpoint</string>
+</resources>

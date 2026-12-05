@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="group_inbox">群聊</string>
+    <string name="group_new">新建群聊</string>
+    <string name="group_settings">群聊设置</string>
+    <string name="group_name">群聊名称</string>
+    <string name="group_name_required">请输入群聊名称</string>
+    <string name="group_members">选择群成员</string>
+    <string name="group_members_required">至少选择两位角色</string>
+    <string name="group_member_count">%1$d 位角色</string>
+    <string name="group_reply_limit">每轮最多回复人数</string>
+    <string name="group_limit_one">1 人</string>
+    <string name="group_limit_two">2 人</string>
+    <string name="group_limit_three">3 人</string>
+    <string name="group_respect_schedule">考虑角色日程</string>
+    <string name="group_rules">群规（可选）</string>
+    <string name="group_rules_hint">例如讨论训练时先给一个具体建议</string>
+    <string name="group_create">创建群聊</string>
+    <string name="group_storage_error">读取或保存群聊失败</string>
+</resources>

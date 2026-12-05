@@ -1,0 +1,80 @@
+plugins { id 'com.android.application' }
+
+def unity = findProject(':unityLibrary')
+def localAsr = providers.gradleProperty('withAsr').map { it.toBoolean() }.getOrElse(false)
+def content = providers.gradleProperty('contentDir').map { rootProject.file(it) }.orNull
+def artwork = content == null ? null : new File(content, 'res')
+
+def sherpaAar = providers.gradleProperty('sherpaAar').orNull
+def sherpaDependency = sherpaAar ? files(rootProject.file(sherpaAar)) : 'com.k2fsa:sherpa-onnx:1.12.23@aar'
+configurations { sherpaArchive }
+def sherpaApiDir = layout.buildDirectory.dir('generated/sherpa-api')
+def unpackSherpaApi = tasks.register('unpackSherpaApi', Sync) {
+    from({ zipTree(configurations.sherpaArchive.singleFile) }) { include 'classes.jar' }
+    into sherpaApiDir
+}
+
+dependencies {
+    implementation 'androidx.core:core:1.13.1'
+    implementation 'androidx.room:room-runtime:2.7.2'
+    annotationProcessor 'androidx.room:room-compiler:2.7.2'
+    implementation 'org.jsoup:jsoup:1.21.2'
+    implementation 'org.jetbrains.kotlin:kotlin-stdlib:2.2.21'
+    if (localAsr) {
+        implementation sherpaDependency
+    } else {
+        sherpaArchive sherpaDependency
+        implementation files(sherpaApiDir.map { it.file('classes.jar') }).builtBy(unpackSherpaApi)
+    }
+    if (unity != null) {
+        implementation project(':unityLibrary')
+        compileOnly files(new File(unity.projectDir, 'libs/unity-classes.jar'))
+    }
+}
+
+android {
+    namespace 'com.campusshowcase.host'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'com.dimenlink.agent.minimal'
+        minSdk 26
+        targetSdk 35
+        versionCode 3
+        versionName '5.0.0-rc.2'
+        ndk { abiFilters 'arm64-v8a' }
+        buildConfigField 'boolean', 'UNITY_PRESENTATION', (unity != null).toString()
+        buildConfigField 'boolean', 'LOCAL_ASR', localAsr.toString()
+    }
+    buildFeatures { buildConfig true }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    sourceSets {
+        main {
+            java.srcDir(unity != null ? 'src/unity/java' : 'src/standalone/java')
+            res.srcDir('src/placeholder/res')
+            if (unity != null) res.srcDir('src/unity/res')
+        }
+        if (content != null) {
+            if (artwork.isDirectory()) {
+                debug.res.srcDir(artwork)
+                release.res.srcDir(artwork)
+            }
+            debug.assets.srcDir(new File(content, 'assets'))
+            release.assets.srcDir(new File(content, 'assets'))
+        }
+        if (unity != null) {
+            debug.manifest.srcFile('src/unity/AndroidManifest.xml')
+            release.manifest.srcFile('src/unity/AndroidManifest.xml')
+        }
+    }
+    androidResources {
+        noCompress += ['onnx', 'unity3d', 'ress', 'resource', 'obb', 'bundle', 'unityexp']
+    }
+    packaging.jniLibs {
+        if (unity != null || localAsr) useLegacyPackaging = true
+        excludes += ['**/libsherpa-onnx-c-api.so', '**/libsherpa-onnx-cxx-api.so']
+    }
+}

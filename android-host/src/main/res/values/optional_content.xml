@@ -1,0 +1,4 @@
+<resources>
+    <string name="presentation_content_required">此版本需要加载 Unity 内容包才能打开 3D 场景。</string>
+    <string name="local_asr_content_required">此版本未包含本地语音识别引擎。</string>
+</resources>

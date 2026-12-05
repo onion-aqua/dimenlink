@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="profile_encounter_locations">可以偶遇的地点</string>
+    <string name="profile_activity">当前公开活动</string>
+    <string name="profile_relationships">人物关系</string>
+    <string name="profile_chat_available">可聊天</string>
+    <string name="profile_voice_available">可语音</string>
+    <string name="profile_encounter_available">可偶遇</string>
+    <plurals name="map_confirmed_bookings">
+        <item quantity="other">%1$d 项已确认预约</item>
+    </plurals>
+</resources>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="explore_return_map">Return to map</string>
+    <string name="explore_forward">Move forward</string>
+    <string name="explore_back">Move back</string>
+    <string name="explore_left">Move left</string>
+    <string name="explore_right">Move right</string>
+    <string name="explore_greet">Say hello</string>
+    <string name="explore_try_outfit">Try on</string>
+    <string name="explore_find_character">Walk up to the character to say hello</string>
+    <string name="explore_near_character">Say hello or try on an outfit</string>
+    <string name="explore_greeting">Hey, you’re here. Want to see today’s outfit?</string>
+    <string name="explore_classroom_near">Say hello</string>
+    <string name="explore_classroom_greeting">Hey, you’re here. Want to sit together for a bit?</string>
+    <string name="explore_campus_greeting">Hey, you’re here. Want to walk together?</string>
+</resources>

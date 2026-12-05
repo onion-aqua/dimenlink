@@ -1,0 +1,5 @@
+<resources>
+    <string name="group_return_latest">回到最新消息</string>
+    <string name="group_message_missing">这条消息已不可用</string>
+    <string name="group_attachment_unsent">附件未发送，请回到群聊后重试</string>
+</resources>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="asr_title">Local speech recognition</string>
+    <string name="asr_settings_hint">Adjust how calls and voice messages are transcribed</string>
+    <string name="asr_model_download">Download offline speech model (239 MB)</string>
+    <string name="asr_model_ready">Offline speech model is ready</string>
+    <string name="asr_model_downloading">Downloading offline speech model · %1$d%%</string>
+    <string name="asr_model_preparing_note">Transcription will begin after the speech model downloads</string>
+    <string name="asr_model_retry">Speech model download failed. Tap to retry.</string>
+    <string name="asr_model_unavailable">Local speech recognition is unavailable. Type a message or retry the download in Local speech recognition settings.</string>
+    <string name="asr_model_note_unavailable">Transcription is temporarily unavailable. You can play the recording and add text manually.</string>
+    <string name="asr_language">Recognition language</string>
+    <string name="asr_call_pause">Call pause</string>
+    <string name="asr_note_pause">Voice message pause</string>
+    <string name="asr_pcm">Save diagnostic audio</string>
+    <string name="asr_pcm_hint">Keeps the latest original and processed PCM for each mode on this device, up to five minutes each. Original call PCM comes from Android AudioRecord.</string>
+    <string name="asr_vocab">Vocabulary corrections</string>
+    <string name="asr_vocab_hint">Enter one rule per line: alias=preferred term, or character or conversation name|alias=preferred term.</string>
+    <string-array name="asr_languages">
+        <item>Automatic</item>
+        <item>Mandarin</item>
+        <item>Cantonese</item>
+        <item>English</item>
+        <item>Japanese</item>
+        <item>Korean</item>
+    </string-array>
+</resources>

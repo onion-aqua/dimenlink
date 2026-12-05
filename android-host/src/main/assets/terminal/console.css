@@ -1,0 +1,3 @@
+html, body { margin: 0; height: 100%; background: #111c25; color: #dae9f2; overflow: hidden; }
+#terminal { box-sizing: border-box; width: 100%; height: 100%; padding: 9px; }
+.xterm .xterm-helper-textarea { font-size: 16px; }

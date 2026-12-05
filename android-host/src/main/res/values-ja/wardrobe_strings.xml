@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="world_ui_dressing_room">更衣室</string>
+    <string name="wardrobe_loading">キャラクターを読み込み中</string>
+    <string name="wardrobe_trying">試着中…</string>
+    <string name="wardrobe_outfit_unavailable">この衣装を読み込めませんでした</string>
+    <string name="wardrobe_unavailable">更衣室を開けませんでした</string>
+    <string name="wardrobe_reset_view">視点をリセット</string>
+    <string name="wardrobe_entering">試着ブースへ移動中</string>
+    <string name="wardrobe_exiting">試着ブースから出ています</string>
+    <string name="wardrobe_reveal">新しい衣装を披露</string>
+    <string name="wardrobe_wearing">着用中</string>
+    <string name="wardrobe_casual">私服</string>
+    <string name="wardrobe_uniform">制服</string>
+    <string name="wardrobe_training">トレーニングウェア</string>
+    <string name="wardrobe_special">特別衣装</string>
+    <string name="wardrobe_style">衣装 %1$s</string>
+    <string name="wardrobe_import_pack">衣装パックを読み込む</string>
+    <string name="wardrobe_pack_loading">衣装パックを読み込み中…</string>
+    <string name="wardrobe_pack_added">衣装パックを読み込みました</string>
+    <string name="wardrobe_pack_error">衣装パックを読み込めませんでした</string>
+    <string name="wardrobe_pack_partial">一部の衣装パックを読み込めませんでした</string>
+    <string name="wardrobe_sets">コーデ一覧</string>
+    <string name="wardrobe_presets">プリセット</string>
+    <string name="wardrobe_my_looks">マイコーデ</string>
+    <string name="wardrobe_my_looks_empty">下の保存ボタンで最初のコーデを保存できます。</string>
+    <string name="wardrobe_named_look">コーデ %1$d</string>
+    <string name="wardrobe_full_view">全身表示に戻す</string>
+    <string name="wardrobe_reset_look">コーデをリセット</string>
+    <string name="wardrobe_reset_question">コーデをリセットしますか？</string>
+    <string name="wardrobe_save_look">コーデを保存</string>
+    <string name="wardrobe_save_question">現在のコーデを保存しますか？</string>
+    <string name="wardrobe_discard_question">試着中のコーデを破棄しますか？</string>
+    <string name="wardrobe_continue">編集を続ける</string>
+    <string name="wardrobe_discard">変更を破棄</string>
+    <string name="wardrobe_look_saved">コーデを保存しました</string>
+    <string name="wardrobe_look_save_failed">コーデを保存できませんでした</string>
+    <string name="wardrobe_look_missing">このコーデの衣装データがありません</string>
+    <string name="wardrobe_preview_only">プレビューのみ</string>
+    <string name="wardrobe_default_head">衣装のデフォルト</string>
+    <string name="wardrobe_preview_body">衣装</string>
+    <string name="wardrobe_preview_head">頭部</string>
+    <string name="wardrobe_preview_empty">このキャラクターには該当するプレビューがありません</string>
+    <string name="wardrobe_preview_error">プレビュー一覧を読み込めません</string>
+    <string name="wardrobe_preview_downloading">プレビューをダウンロード中</string>
+    <string name="wardrobe_preview_retry">ダウンロード失敗。タップして再試行</string>
+</resources>

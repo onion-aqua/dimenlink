@@ -1,0 +1,5 @@
+<resources>
+    <string name="group_return_latest">最新のメッセージに戻る</string>
+    <string name="group_message_missing">このメッセージは表示できません</string>
+    <string name="group_attachment_unsent">添付ファイルを送信できませんでした。グループに戻ってもう一度お試しください。</string>
+</resources>

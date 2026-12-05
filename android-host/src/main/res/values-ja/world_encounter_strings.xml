@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="encounter_history_title">会話履歴</string>
+    <string name="encounter_history_empty">会話履歴はまだありません</string>
+    <string name="encounter_history_timeline">会話のタイムライン</string>
+    <string name="encounter_history_you">あなた</string>
+    <string name="encounter_history_character">キャラクター</string>
+    <string name="encounter_history_favorite">この会話をお気に入りに追加</string>
+    <string name="encounter_history_unfavorite">この会話をお気に入りから削除</string>
+    <string name="encounter_present">ここにいる人物</string>
+    <string name="encounter_empty">自由に探索できます</string>
+    <string name="encounter_actor_failed">キャラクターを表示できません</string>
+    <string name="encounter_actor_unavailable">会話できません</string>
+    <string name="encounter_actor_busy">取り込み中</string>
+    <string name="encounter_talk">話しかける</string>
+    <string name="encounter_actor_select">見る</string>
+    <string name="encounter_actor_action">%1$s · %2$s</string>
+    <string name="encounter_coach">ダンスコーチ</string>
+    <string name="encounter_preparing">準備中…</string>
+    <string name="encounter_generating">返事を準備中…</string>
+    <string name="encounter_playing">再生中</string>
+    <string name="encounter_reply">何を話しますか？</string>
+    <string name="encounter_partner_depart">%1$sに席を外してもらう</string>
+    <string name="encounter_partner_return">%1$sを呼び戻す</string>
+    <string name="encounter_roster_updating">参加状況を更新中…</string>
+    <string name="encounter_roster_failed">参加状況を更新できませんでした。もう一度お試しください。</string>
+    <string name="encounter_generation_failed">返事を生成できませんでした。</string>
+    <string name="encounter_playback_failed">再生が中断されました。</string>
+    <string name="encounter_ending">会話を終了中…</string>
+    <string name="encounter_hint">メッセージを入力</string>
+    <string name="encounter_send">送信</string>
+    <string name="encounter_retry">再試行</string>
+    <string name="encounter_end">終了</string>
+    <string name="encounter_ground">グラウンド</string>
+    <string name="encounter_timezone">ワールドのタイムゾーン</string>
+    <string name="encounter_timezone_hint">Asia/Tokyo などのタイムゾーンを入力</string>
+    <string name="encounter_timezone_error">無効なタイムゾーン</string>
+    <string name="encounter_presence_hint">誰かが近くにいます</string>
+    <string name="encounter_debug_clock">ワールド時刻（デバッグ）</string>
+    <string name="encounter_debug_clock_hint">2026-11-27T16:30 のように入力。空欄で現在時刻に戻ります。</string>
+    <string name="encounter_debug_clock_error">無効な日時</string>
+</resources>

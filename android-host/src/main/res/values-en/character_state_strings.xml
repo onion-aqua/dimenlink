@@ -1,0 +1,153 @@
+<resources>
+    <string name="state_ui_title">Character state</string>
+    <string name="state_ui_loading">Loading character state…</string>
+    <string name="state_ui_history">State history</string>
+    <string name="state_ui_unavailable">Could not load character state</string>
+    <string name="state_ui_stress_hint">Higher stress scores mean more stress</string>
+    <string name="state_ui_radar_current">Current</string>
+    <string name="state_ui_radar_previous">Before</string>
+    <string name="state_ui_score">%1$s, %2$d out of 100, %3$s</string>
+    <string name="state_ui_all">All attributes</string>
+    <string name="state_ui_history_unavailable">Could not load the state history</string>
+    <string name="state_ui_none">No state changes yet</string>
+    <string name="state_ui_more">Load more</string>
+    <string name="state_ui_message">Chat · %1$s</string>
+    <string-array name="state_ui_affection">
+        <item>Affection</item>
+        <item>Aversion</item>
+        <item>Dislike</item>
+        <item>Rejection</item>
+        <item>Distant</item>
+        <item>Neutral</item>
+        <item>Warm</item>
+        <item>Fond</item>
+        <item>Smitten</item>
+        <item>Attached</item>
+        <item>In love</item>
+        <item>Avoids contact when possible.</item>
+        <item>Often sees contact as an intrusion.</item>
+        <item>Tends to reject attempts to get closer.</item>
+        <item>Stays polite with little interest in talking.</item>
+        <item>Has no clear feelings toward the other person yet.</item>
+        <item>Welcomes friendly gestures.</item>
+        <item>Actively cares about the other person\'s feelings.</item>
+        <item>Is moved by the other person\'s opinion.</item>
+        <item>Feels strongly attached to the other person.</item>
+        <item>Feels deep and lasting love.</item>
+    </string-array>
+    <string-array name="state_ui_trust">
+        <item>Trust</item>
+        <item>Distrust</item>
+        <item>Guarded</item>
+        <item>Suspicious</item>
+        <item>Cautious</item>
+        <item>Reserved</item>
+        <item>Tentative trust</item>
+        <item>Trusting</item>
+        <item>High trust</item>
+        <item>Deep trust</item>
+        <item>Full trust</item>
+        <item>Will not share important information.</item>
+        <item>Checks the other person\'s motives carefully.</item>
+        <item>Has doubts and avoids sharing private matters.</item>
+        <item>Is still judging whether the other person is reliable.</item>
+        <item>Can cooperate while keeping some thoughts private.</item>
+        <item>Is willing to entrust low-risk tasks.</item>
+        <item>Assumes good intentions and can share most thoughts.</item>
+        <item>Can entrust important matters to the other person.</item>
+        <item>Can rely on the other person at critical moments.</item>
+        <item>Trusts the other person with important decisions.</item>
+    </string-array>
+    <string-array name="state_ui_intimacy">
+        <item>Closeness</item>
+        <item>Strangers</item>
+        <item>Distant</item>
+        <item>Familiar</item>
+        <item>Acquainted</item>
+        <item>Comfortable</item>
+        <item>Open</item>
+        <item>Close</item>
+        <item>Very close</item>
+        <item>Deep bond</item>
+        <item>Fully open</item>
+        <item>Knows little about the other person\'s life or habits.</item>
+        <item>Can talk while maintaining clear boundaries.</item>
+        <item>Remembers a few things about the other person.</item>
+        <item>Exchanges everyday greetings naturally.</item>
+        <item>Meets more regularly while respecting personal space.</item>
+        <item>Volunteers details about everyday life.</item>
+        <item>Knows the other person\'s habits and talks freely.</item>
+        <item>Can express needs and vulnerability.</item>
+        <item>Understands the other person deeply and shares an easy rapport.</item>
+        <item>Can share innermost feelings freely while remaining independent.</item>
+    </string-array>
+    <string-array name="state_ui_stability">
+        <item>Stability</item>
+        <item>Unstable</item>
+        <item>Fragile</item>
+        <item>Volatile</item>
+        <item>Sensitive</item>
+        <item>Variable</item>
+        <item>Steady</item>
+        <item>Balanced</item>
+        <item>Composed</item>
+        <item>Very steady</item>
+        <item>Resilient</item>
+        <item>Struggles to keep reactions steady.</item>
+        <item>Small triggers can provoke a strong reaction.</item>
+        <item>Often swings between emotional states.</item>
+        <item>Tone and events can easily sway emotions.</item>
+        <item>Occasionally loses balance but usually recovers.</item>
+        <item>Stays calm through most daily situations.</item>
+        <item>Handles routine stress with stable emotions.</item>
+        <item>Can work through emotions thoughtfully during conflict.</item>
+        <item>Keeps sound judgment amid major changes.</item>
+        <item>Regulates reactions even under strong stimulation.</item>
+    </string-array>
+    <string-array name="state_ui_stress">
+        <item>Stress</item>
+        <item>None</item>
+        <item>Relaxed</item>
+        <item>Slight</item>
+        <item>Mild</item>
+        <item>Moderate</item>
+        <item>Noticeable</item>
+        <item>High</item>
+        <item>Severe</item>
+        <item>Extreme</item>
+        <item>Overwhelmed</item>
+        <item>Has no noticeable psychological strain.</item>
+        <item>Feels relaxed in body and mind.</item>
+        <item>Feels slight strain but can still talk naturally.</item>
+        <item>Worries are starting to occupy attention.</item>
+        <item>Managing current worries takes effort.</item>
+        <item>Stress is affecting focus or patience.</item>
+        <item>Complex conversations and conflict take more effort.</item>
+        <item>Often struggles to handle several things at once.</item>
+        <item>Feels a heavy burden and may withdraw or lose control.</item>
+        <item>Needs a break and struggles to cope with further stimulation.</item>
+    </string-array>
+    <string-array name="state_ui_energy">
+        <item>Energy</item>
+        <item>Exhausted</item>
+        <item>Drained</item>
+        <item>Very tired</item>
+        <item>Fatigued</item>
+        <item>Low</item>
+        <item>Average</item>
+        <item>Alert</item>
+        <item>Energized</item>
+        <item>Active</item>
+        <item>Vigorous</item>
+        <item>Has almost no energy to continue.</item>
+        <item>Can barely manage a short exchange.</item>
+        <item>Finds sustained focus difficult.</item>
+        <item>Needs rest and talks at a slower pace.</item>
+        <item>Is willing to talk but tires easily.</item>
+        <item>Has enough energy for ordinary activities.</item>
+        <item>Feels alert and can engage naturally.</item>
+        <item>Has energy to participate actively in longer conversations.</item>
+        <item>Stays lively and engaged over time.</item>
+        <item>Feels highly motivated, focused, and ready to act.</item>
+    </string-array>
+</resources>

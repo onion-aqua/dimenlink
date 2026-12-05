@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "trainingFacts": 2,
+  "trainingWindowHours": 168,
+  "dailyLimit": 3,
+  "templates": []
+}

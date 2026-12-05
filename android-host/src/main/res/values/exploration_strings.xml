@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="explore_return_map">返回地图</string>
+    <string name="explore_forward">向前</string>
+    <string name="explore_back">后退</string>
+    <string name="explore_left">向左</string>
+    <string name="explore_right">向右</string>
+    <string name="explore_greet">打招呼</string>
+    <string name="explore_try_outfit">试衣</string>
+    <string name="explore_find_character">走近角色，就能打招呼</string>
+    <string name="explore_near_character">可以打招呼或试衣</string>
+    <string name="explore_greeting">你来啦。想看看今天的搭配吗？</string>
+    <string name="explore_classroom_near">可以打招呼</string>
+    <string name="explore_classroom_greeting">你来啦。今天想一起坐一会儿吗？</string>
+    <string name="explore_campus_greeting">你来啦。要一起走走吗？</string>
+</resources>

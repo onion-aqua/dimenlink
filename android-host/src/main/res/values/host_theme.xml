@@ -1,0 +1,10 @@
+<resources>
+    <color name="dimenlink_launcher_background">#808DCB</color>
+    <style name="HostLight" parent="@android:style/Theme.Material.Light.NoActionBar"/>
+    <style name="HostDarkBase" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#191c23</item>
+        <item name="android:colorAccent">#8eb9ff</item>
+    </style>
+    <style name="HostDark" parent="HostDarkBase"/>
+    <style name="HostTheme" parent="HostLight"/>
+</resources>

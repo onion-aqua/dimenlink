@@ -1,0 +1,4 @@
+<resources>
+    <string name="presentation_content_required">3D シーンを開くには Unity コンテンツを組み込んだビルドが必要です。</string>
+    <string name="local_asr_content_required">このビルドには端末音声認識エンジンが含まれていません。</string>
+</resources>

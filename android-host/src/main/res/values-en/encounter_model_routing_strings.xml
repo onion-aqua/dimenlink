@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="encounter_route_title">Encounter model routing</string>
+    <string name="encounter_route_enable">Enable smart model routing</string>
+    <string name="encounter_route_fallback">Retry with the current default model on failure</string>
+    <string name="encounter_route_probe">Choose a slot to test Beat v1</string>
+    <string name="encounter_route_auto">Automatic</string>
+    <string name="encounter_route_current">Current default model</string>
+    <string name="encounter_route_override">Encounter tier override · %1$s</string>
+    <string name="encounter_route_verified">Beat v1 verified</string>
+    <string name="encounter_route_unverified">Beat v1 verification needed</string>
+    <string name="encounter_route_slot_required">Save an AI service slot first.</string>
+    <string name="encounter_route_canon">Retrieve canon knowledge during encounters</string>
+    <string name="encounter_local_opening">Prepare local encounter openings</string>
+    <string name="encounter_emotion_v2">Continuous emotional performance</string>
+    <string name="encounter_group_enabled">Two-character encounters</string>
+    <string name="encounter_group_memory_enabled">Separate encounter memories</string>
+    <string name="encounter_npc_relationship_enabled">Dynamic NPC relationships</string>
+</resources>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="asr_title">本地语音识别</string>
+    <string name="asr_settings_hint">调节通话和语音消息的识别方式</string>
+    <string name="asr_model_download">下载离线语音模型（239 MB）</string>
+    <string name="asr_model_ready">离线语音模型已就绪</string>
+    <string name="asr_model_downloading">正在下载离线语音模型 · %1$d%%</string>
+    <string name="asr_model_preparing_note">正在下载离线语音模型，完成后开始转写</string>
+    <string name="asr_model_retry">语音模型下载失败，点按重试</string>
+    <string name="asr_model_unavailable">本地语音识别未就绪。可使用文字输入，或在「本地语音识别」设置中重试下载。</string>
+    <string name="asr_model_note_unavailable">暂时无法转写，录音仍可试听并手动补写文字。</string>
+    <string name="asr_language">识别语言</string>
+    <string name="asr_call_pause">通话停顿</string>
+    <string name="asr_note_pause">语音消息停顿</string>
+    <string name="asr_pcm">保存调试音频</string>
+    <string name="asr_pcm_hint">开启后，设备保留每种模式最近一次的原始与处理后 PCM（各最多五分钟）。通话的原始 PCM 来自 Android AudioRecord。</string>
+    <string name="asr_vocab">专有词纠错</string>
+    <string name="asr_vocab_hint">每行填写一条规则：错词=正确词，或 角色名／会话名|错词=正确词。</string>
+    <string-array name="asr_languages">
+        <item>自动识别</item>
+        <item>普通话</item>
+        <item>粤语</item>
+        <item>英语</item>
+        <item>日语</item>
+        <item>韩语</item>
+    </string-array>
+</resources>

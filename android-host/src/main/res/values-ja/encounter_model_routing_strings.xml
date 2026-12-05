@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="encounter_route_title">遭遇時のモデルルーティング</string>
+    <string name="encounter_route_enable">モデルルーティングを有効にする</string>
+    <string name="encounter_route_fallback">失敗時は既定のモデルで再試行</string>
+    <string name="encounter_route_probe">スロットを選んで Beat v1 をテスト</string>
+    <string name="encounter_route_auto">自動判定</string>
+    <string name="encounter_route_current">現在の既定モデル</string>
+    <string name="encounter_route_override">遭遇時の優先モード · %1$s</string>
+    <string name="encounter_route_verified">Beat v1 確認済み</string>
+    <string name="encounter_route_unverified">Beat v1 未確認</string>
+    <string name="encounter_route_slot_required">先に AI サービスのスロットを保存してください。</string>
+    <string name="encounter_route_canon">遭遇中に原作知識を検索する</string>
+    <string name="encounter_local_opening">遭遇の最初の一言を端末で用意する</string>
+    <string name="encounter_emotion_v2">連続した感情演出</string>
+    <string name="encounter_group_enabled">二人同時の遭遇</string>
+    <string name="encounter_group_memory_enabled">複数人の遭遇記憶を分ける</string>
+    <string name="encounter_npc_relationship_enabled">NPC同士の関係変化</string>
+</resources>

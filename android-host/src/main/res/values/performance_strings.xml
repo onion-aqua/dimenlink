@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="performance_title">性能与特效</string>
+    <string name="performance_summary">调整液态玻璃、场景、光照和人物特效</string>
+    <string name="performance_glass">液态玻璃</string>
+    <string name="performance_glass_detail">玻璃精细度</string>
+    <string name="performance_glass_detail_hint">调整背景模糊和折射的采样精细度。</string>
+    <string name="performance_glass_cadence">玻璃更新速度</string>
+    <string name="performance_glass_cadence_hint">调整 3D 界面玻璃背景的采样频率上限。</string>
+    <string name="performance_cadence_low">30 次/秒</string>
+    <string name="performance_cadence_standard">60 次/秒</string>
+    <string name="performance_cadence_high">同刷新率</string>
+    <string name="performance_rendering">3D 渲染</string>
+    <string name="performance_scene">场景画质</string>
+    <string name="performance_scene_hint">调整渲染分辨率与抗锯齿。打开下一个 3D 界面时生效。</string>
+    <string name="performance_lighting">光照精细度</string>
+    <string name="performance_lighting_hint">调整阴影的清晰度和绘制距离。</string>
+    <string name="performance_character">人物特效</string>
+    <string name="performance_character_hint">节能档关闭人物的额外描边。</string>
+    <string name="performance_low">节能</string>
+    <string name="performance_standard">标准</string>
+    <string name="performance_high">精细</string>
+</resources>

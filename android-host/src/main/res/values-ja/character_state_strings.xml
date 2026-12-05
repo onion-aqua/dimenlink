@@ -1,0 +1,153 @@
+<resources>
+    <string name="state_ui_title">キャラクターの状態</string>
+    <string name="state_ui_loading">キャラクターの状態を読み込み中…</string>
+    <string name="state_ui_history">状態の変化履歴</string>
+    <string name="state_ui_unavailable">キャラクターの状態を読み込めません</string>
+    <string name="state_ui_stress_hint">数値が高いほどストレスが強い状態です</string>
+    <string name="state_ui_radar_current">現在</string>
+    <string name="state_ui_radar_previous">以前</string>
+    <string name="state_ui_score">%1$s、100点中%2$d点、%3$s</string>
+    <string name="state_ui_all">すべての項目</string>
+    <string name="state_ui_history_unavailable">変化履歴を読み込めません</string>
+    <string name="state_ui_none">状態の変化はまだありません</string>
+    <string name="state_ui_more">さらに読み込む</string>
+    <string name="state_ui_message">チャット · %1$s</string>
+    <string-array name="state_ui_affection">
+        <item>好感度</item>
+        <item>嫌悪</item>
+        <item>強い反感</item>
+        <item>拒絶</item>
+        <item>よそよそしい</item>
+        <item>中立</item>
+        <item>親しみ</item>
+        <item>好意</item>
+        <item>ときめき</item>
+        <item>強い愛着</item>
+        <item>深い愛情</item>
+        <item>接触をできるだけ避ける。</item>
+        <item>話しかけられることを迷惑に感じやすい。</item>
+        <item>相手が近づこうとすると拒みがち。</item>
+        <item>礼儀正しく接するが、交流には消極的。</item>
+        <item>相手に対してまだ特別な感情はない。</item>
+        <item>相手の親切を喜んで受け入れる。</item>
+        <item>相手の気持ちを自ら気にかける。</item>
+        <item>相手の評価を気にし、心を大きく動かされる。</item>
+        <item>相手に強い愛着を抱く。</item>
+        <item>相手に深く持続的な愛情を抱く。</item>
+    </string-array>
+    <string-array name="state_ui_trust">
+        <item>信頼度</item>
+        <item>全く信じない</item>
+        <item>強い警戒</item>
+        <item>強い疑い</item>
+        <item>慎重に観察</item>
+        <item>保留</item>
+        <item>信頼の芽生え</item>
+        <item>信頼</item>
+        <item>強い信頼</item>
+        <item>深い信頼</item>
+        <item>全面的に信頼</item>
+        <item>大切な情報を相手に伝えたくない。</item>
+        <item>相手の意図を慎重に確かめる。</item>
+        <item>相手に疑いを抱き、私事を明かさない。</item>
+        <item>相手が頼れるかどうか見極めている。</item>
+        <item>協力はできるが、自分の考えは一部伏せる。</item>
+        <item>負担の小さいことなら任せてみる。</item>
+        <item>相手の善意を信じ、多くの考えを共有できる。</item>
+        <item>大切なことを相手に任せられる。</item>
+        <item>大事な場面でも相手を頼れる。</item>
+        <item>重要な決断を相手に委ねられる。</item>
+    </string-array>
+    <string-array name="state_ui_intimacy">
+        <item>親密度</item>
+        <item>よそよそしい</item>
+        <item>距離がある</item>
+        <item>顔見知り</item>
+        <item>知り合い</item>
+        <item>気楽</item>
+        <item>心を開く</item>
+        <item>親しい</item>
+        <item>かなり親密</item>
+        <item>深い絆</item>
+        <item>打ち解けている</item>
+        <item>お互いの暮らしや習慣をほとんど知らない。</item>
+        <item>会話はできるが、互いの境界をはっきり保つ。</item>
+        <item>相手の特徴をいくつか覚えている。</item>
+        <item>日常の挨拶を自然に交わせる。</item>
+        <item>交流が安定し、お互いの時間も尊重する。</item>
+        <item>自分の日常を進んで話す。</item>
+        <item>互いの習慣を知り、気軽に話せる。</item>
+        <item>弱さや必要なことを伝えられるほど親しい。</item>
+        <item>互いを深く理解し、自然に息が合う。</item>
+        <item>自立したまま、内心まで気兼ねなく話せる。</item>
+    </string-array>
+    <string-array name="state_ui_stability">
+        <item>情緒の安定</item>
+        <item>極めて不安定</item>
+        <item>傷つきやすい</item>
+        <item>変動が大きい</item>
+        <item>影響されやすい</item>
+        <item>時に揺れる</item>
+        <item>おおむね平静</item>
+        <item>安定</item>
+        <item>落ち着いている</item>
+        <item>非常に安定</item>
+        <item>強い安定感</item>
+        <item>落ち着いた反応を保つのが難しい。</item>
+        <item>小さな刺激にも強く反応しやすい。</item>
+        <item>気分が頻繁に入れ替わる。</item>
+        <item>会話の口調や出来事に感情を左右されやすい。</item>
+        <item>時々気持ちが乱れるが、通常は立て直せる。</item>
+        <item>大半の日常場面で平静を保てる。</item>
+        <item>感情は安定しており、日常の刺激に対処できる。</item>
+        <item>対立の中でも感情を丁寧に整理できる。</item>
+        <item>大きな動揺の中でも判断力を保てる。</item>
+        <item>強い刺激を受けても反応を調整できる。</item>
+    </string-array>
+    <string-array name="state_ui_stress">
+        <item>ストレス</item>
+        <item>なし</item>
+        <item>リラックス</item>
+        <item>わずか</item>
+        <item>軽度</item>
+        <item>中程度</item>
+        <item>はっきりある</item>
+        <item>高い</item>
+        <item>かなり高い</item>
+        <item>非常に高い</item>
+        <item>限界に近い</item>
+        <item>目立った心理的負担はない。</item>
+        <item>体も気持ちも比較的くつろいでいる。</item>
+        <item>わずかな負担はあるが、自然に話せる。</item>
+        <item>心配事が少しずつ注意を占める。</item>
+        <item>今の心配事に対処するために気力を使う。</item>
+        <item>注意力や忍耐に影響が出始める。</item>
+        <item>複雑な会話や対立の処理に苦労する。</item>
+        <item>複数のことを同時にこなすのが難しい。</item>
+        <item>心理的負担が非常に重く、回避や混乱が起きやすい。</item>
+        <item>ひと息つく必要があり、刺激に耐え続けるのが難しい。</item>
+    </string-array>
+    <string-array name="state_ui_energy">
+        <item>気力</item>
+        <item>消耗しきっている</item>
+        <item>ひどく疲れている</item>
+        <item>かなり疲れている</item>
+        <item>疲労</item>
+        <item>気力が低い</item>
+        <item>普通</item>
+        <item>良好</item>
+        <item>元気</item>
+        <item>活発</item>
+        <item>気力に満ちている</item>
+        <item>これ以上取り組む力がほとんど残っていない。</item>
+        <item>短い会話をするのがやっと。</item>
+        <item>長時間集中するのが難しい。</item>
+        <item>休息が必要で、会話のペースが遅い。</item>
+        <item>交流する気はあるが、疲れやすい。</item>
+        <item>普段の活動をこなす気力がある。</item>
+        <item>調子がよく、自然に会話に入れる。</item>
+        <item>長めの会話にも積極的に参加する余裕がある。</item>
+        <item>活力があり、長く取り組める。</item>
+        <item>意欲と集中力が高く、進んで行動できる。</item>
+    </string-array>
+</resources>

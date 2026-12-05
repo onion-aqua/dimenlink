@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="explore_return_map">マップに戻る</string>
+    <string name="explore_forward">前に進む</string>
+    <string name="explore_back">後ろに下がる</string>
+    <string name="explore_left">左に進む</string>
+    <string name="explore_right">右に進む</string>
+    <string name="explore_greet">挨拶する</string>
+    <string name="explore_try_outfit">試着する</string>
+    <string name="explore_find_character">近づくと挨拶できます</string>
+    <string name="explore_near_character">挨拶や試着ができます</string>
+    <string name="explore_greeting">来てくれたんだね。今日のコーデ、見てみる？</string>
+    <string name="explore_classroom_near">挨拶ができます</string>
+    <string name="explore_classroom_greeting">来てくれたんだね。少し一緒に座っていかない？</string>
+    <string name="explore_campus_greeting">来てくれたんだね。一緒に歩かない？</string>
+</resources>

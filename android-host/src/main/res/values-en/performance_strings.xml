@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="performance_title">Performance &amp; effects</string>
+    <string name="performance_summary">Adjust Liquid Glass, scenes, lighting and character effects</string>
+    <string name="performance_glass">Liquid Glass</string>
+    <string name="performance_glass_detail">Glass detail</string>
+    <string name="performance_glass_detail_hint">Adjust the sampling quality for background blur and refraction.</string>
+    <string name="performance_glass_cadence">Glass refresh rate</string>
+    <string name="performance_glass_cadence_hint">Limit background sampling for glass over 3D views.</string>
+    <string name="performance_cadence_low">30 Hz</string>
+    <string name="performance_cadence_standard">60 Hz</string>
+    <string name="performance_cadence_high">Match display</string>
+    <string name="performance_rendering">3D rendering</string>
+    <string name="performance_scene">Scene quality</string>
+    <string name="performance_scene_hint">Adjust render resolution and anti-aliasing. Applies when you open a 3D view.</string>
+    <string name="performance_lighting">Lighting detail</string>
+    <string name="performance_lighting_hint">Adjust shadow resolution and drawing distance.</string>
+    <string name="performance_character">Character effects</string>
+    <string name="performance_character_hint">Battery saver turns off extra character outlines.</string>
+    <string name="performance_low">Battery saver</string>
+    <string name="performance_standard">Standard</string>
+    <string name="performance_high">High</string>
+</resources>

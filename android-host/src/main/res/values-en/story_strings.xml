@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="story_open">Story</string>
+    <string name="story_select">Choose a story</string>
+    <string name="story_kotone">Kotone Fujita</string>
+    <string name="story_dual">Sumika Shiun and the dance coach</string>
+    <string name="story_unavailable">The story could not be loaded</string>
+</resources>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gh_title">查找聊天记录</string>
+    <string name="gh_query">搜索消息或文件名</string>
+    <string name="gh_people">人员</string>
+    <string name="gh_media">媒体</string>
+    <string name="gh_files">文件</string>
+    <string name="gh_time">时间</string>
+    <string name="gh_anyone">所有人</string>
+    <string name="gh_me">我</string>
+    <string name="gh_all_types">不限类型</string>
+    <string name="gh_all_media">全部媒体</string>
+    <string name="gh_images">图片</string>
+    <string name="gh_videos">视频</string>
+    <string name="gh_audio">音频</string>
+    <string name="gh_all_files">全部文件</string>
+    <string name="gh_any_date">不限时间</string>
+    <string name="gh_today">今天</string>
+    <string name="gh_week">近 7 天</string>
+    <string name="gh_month">近 30 天</string>
+    <string name="gh_range">自定义日期范围</string>
+    <string name="gh_from">开始日期</string>
+    <string name="gh_to">结束日期</string>
+    <string name="gh_no_results">没有找到聊天记录</string>
+    <string name="gh_undated">时间未知</string>
+</resources>

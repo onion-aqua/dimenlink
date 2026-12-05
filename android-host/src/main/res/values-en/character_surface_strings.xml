@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="profile_encounter_locations">Encounter locations</string>
+    <string name="profile_activity">Current public activity</string>
+    <string name="profile_relationships">Relationships</string>
+    <string name="profile_chat_available">Chat</string>
+    <string name="profile_voice_available">Voice</string>
+    <string name="profile_encounter_available">Encounters</string>
+    <plurals name="map_confirmed_bookings">
+        <item quantity="one">%1$d confirmed appointment</item>
+        <item quantity="other">%1$d confirmed appointments</item>
+    </plurals>
+</resources>

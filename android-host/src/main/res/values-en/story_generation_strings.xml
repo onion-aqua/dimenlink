@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="story_generation_open">Generate story</string>
+    <string name="story_generation_no_options">No characters or locations are available.</string>
+    <string name="story_generation_failed_code">%1$s (%2$s)</string>
+    <string name="story_generation_synopsis">Synopsis</string>
+    <string name="story_generation_synopsis_hint">For example, Sumika meets the trainer on the playground after school and they discuss the next performance.</string>
+    <string name="story_generation_synopsis_required">Enter a synopsis.</string>
+    <string name="story_generation_cast">Cast</string>
+    <string name="story_generation_cast_outfit">%1$s · %2$s</string>
+    <string name="story_generation_cast_required">Add at least one character.</string>
+    <string name="story_generation_add_actor">Add character</string>
+    <string name="story_generation_remove_actor">Remove character</string>
+    <string name="story_generation_outfit">Choose outfit</string>
+    <string name="story_generation_place">Location</string>
+    <string name="story_generation_place_value">Location · %1$s</string>
+    <string name="story_generation_time">Time of day</string>
+    <string name="story_generation_time_value">Time · %1$s</string>
+    <string name="story_generation_noon">Noon</string>
+    <string name="story_generation_language">Language settings</string>
+    <string name="story_generation_submit">Generate</string>
+    <string name="story_generation_running">Generating the story and validating its assets…</string>
+    <string name="story_generation_preparing_voice">Preparing story voices…</string>
+    <string name="story_generation_failed">Generation failed. Try again.</string>
+    <string name="story_generation_ready">Your story is ready to play.</string>
+    <string name="story_generation_chat_model_required">Configure and activate a chat model in the chat settings first.</string>
+    <string name="story_generation_chat_model_unauthorized">The active chat model rejected authorization. Check its chat settings.</string>
+    <string name="story_generation_shortened">The available part of the story was saved after generation stopped.</string>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="group_chat_content_empty">No messages in this group yet</string>
+    <string name="group_chat_content_mention">Mention a group member</string>
+    <string name="group_chat_content_waiting">Waiting for group replies…</string>
+    <string name="group_chat_content_replying">%1$s is replying…</string>
+    <string name="group_chat_content_quiet">No one replied this round</string>
+    <string name="group_chat_content_reply_error">Couldn’t load replies for this round</string>
+    <string name="group_chat_content_history_error">Couldn’t load group chat history</string>
+    <string name="group_chat_content_limit">Each message can contain up to %1$d characters</string>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="inbox_add_menu">追加メニュー</string>
+    <string name="inbox_create_group">グループチャットを作成</string>
+    <string name="inbox_groups">グループ</string>
+    <string name="inbox_no_groups">グループチャットはありません</string>
+    <string name="inbox_pin">ピン留め</string>
+    <string name="inbox_unpin">ピン留めを解除</string>
+    <string name="inbox_pinned">ピン留め済み</string>
+    <string name="inbox_pin_limit">ピン留めできる連絡先は%1$d人までです</string>
+</resources>

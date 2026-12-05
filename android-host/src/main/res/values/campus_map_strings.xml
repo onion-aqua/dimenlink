@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="campus_map_title">校园地图</string>
+    <string name="campus_map_present_people">%1$s，%2$s在场</string>
+    <string name="campus_map_cards">场景卡片</string>
+    <string name="campus_map_show_navigation">显示页面切换栏</string>
+    <string name="campus_map_gate">学园正门</string>
+    <string name="campus_map_courtyard">校园中庭</string>
+    <string name="campus_map_teaching">教学楼</string>
+    <string name="campus_map_practice">训练区</string>
+    <string name="campus_map_venue">演出场馆</string>
+    <string name="campus_map_render">场景预览</string>
+    <string name="campus_map_render_time">%1$s预览</string>
+    <string name="campus_map_explore">进入探索</string>
+    <string name="campus_map_preview">查看场景</string>
+    <string name="campus_map_unavailable">暂时无法进入该地点</string>
+    <string name="campus_map_choose_place">选择地点</string>
+    <string name="campus_map_choose_view">切换视角</string>
+    <string name="campus_map_auto_view">随场景时间选择视角</string>
+    <string name="campus_map_clock_value">场景时间 %1$s</string>
+    <string name="campus_map_season">选择季节</string>
+    <string name="campus_map_season_spring">春季</string>
+    <string name="campus_map_season_summer">夏季</string>
+    <string name="campus_map_season_autumn">秋季</string>
+    <string name="campus_map_season_winter">冬季</string>
+    <string name="campus_map_season_automatic">跟随世界日期</string>
+    <string name="campus_map_manage_world">管理世界</string>
+</resources>

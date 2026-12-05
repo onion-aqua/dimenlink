@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="narrative_archive">ストーリー記録</string>
+    <string name="narrative_empty">表示できるストーリーはありません。</string>
+    <string name="narrative_completed">完了</string>
+    <string name="narrative_accept">招待を受ける</string>
+    <string name="narrative_modify">予定を変更</string>
+    <string name="narrative_decline">断る</string>
+    <string name="narrative_later">あとで決める</string>
+    <string name="narrative_enter">現地へ行く</string>
+    <string name="narrative_explain">チャットで説明する</string>
+    <string name="narrative_continue">続ける</string>
+    <string name="narrative_choice_unavailable">この選択肢は現在利用できません。</string>
+    <string name="narrative_enabled">動的ストーリー進行</string>
+    <string name="narrative_planning">有料AIストーリー案</string>
+    <string name="narrative_available">参加可能</string>
+    <string name="narrative_booked">予約済み</string>
+    <string name="narrative_underway">進行中</string>
+    <string name="narrative_expired">期限切れ</string>
+    <string name="narrative_closed">終了</string>
+    <string name="narrative_reconfirm_notice">以前の予定は無効です。日時を再確認してください。</string>
+    <string name="narrative_reconfirm">予定を再確認</string>
+    <string name="narrative_discussion_recorded">会話を記録済み</string>
+    <string name="narrative_before_message_actions">このメッセージを残し、その後の物語の操作を取り消す</string>
+    <string name="narrative_details">物語の詳細を見る</string>
+    <string name="narrative_details_empty">この分岐で表示できる物語の記録はありません。</string>
+    <string name="narrative_player">あなた</string>
+    <string name="narrative_sources">記録と出典</string>
+    <string name="narrative_source_encounter">再生済みの出会い</string>
+    <string name="narrative_source_chat">完了した会話</string>
+    <string name="narrative_source_world">公開された活動</string>
+    <string name="narrative_source_appointment">元の予定</string>
+    <string name="narrative_close_details">閉じる</string>
+    <string name="narrative_performance_receipts">動作と表情の再生記録 %1$d 件</string>
+</resources>

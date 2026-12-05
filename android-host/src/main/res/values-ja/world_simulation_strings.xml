@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="world_sim_heading">自律生活</string>
+    <string name="world_sim_enabled">世界シミュレーション</string>
+    <string name="world_sim_offline">オフライン進行</string>
+    <string name="world_sim_routine">日常活動</string>
+    <string name="world_sim_social">NPC同士の交流</string>
+    <string name="world_sim_relationships">NPCの関係変化</string>
+    <string name="world_sim_memory">NPCの日常記憶</string>
+    <string name="world_sim_transfer">公開できる体験を共有</string>
+    <string name="world_sim_timeline">公開生活記録</string>
+    <string name="world_sim_paid">有料AIシーン案</string>
+    <string name="world_sim_frequency">交流頻度</string>
+    <string name="world_sim_social_limit">キャラクターごとの1日上限（0～4）</string>
+    <string name="world_sim_joint_training">合同練習中</string>
+    <string name="world_sim_training">練習</string>
+    <string name="world_sim_study">勉強</string>
+    <string name="world_sim_meal">食事</string>
+    <string name="world_sim_shared_meal">一緒に食事</string>
+    <string name="world_sim_completed">完了 · %1$s</string>
+    <string name="world_sim_record">生活記録</string>
+    <string name="world_sim_join">活動に参加</string>
+</resources>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="world_local_clock">世界时间 · %1$s</string>
+    <string name="world_activity_hint">这里有人活动</string>
+    <string name="world_activity_marker">%1$s ·</string>
+    <string name="world_activity_accessibility">%1$s，有活动迹象</string>
+    <string name="world_clock_settings">世界时间设置</string>
+    <string name="world_timezone">选择时区</string>
+    <string name="world_clock_zone_value">时区 · %1$s</string>
+    <string name="world_clock_follow">跟随世界时钟</string>
+    <string name="world_clock_fixed">自选测试时间</string>
+    <string name="world_clock_pick_date">选择日期 · %1$s</string>
+    <string name="world_clock_pick_time">选择时间 · %1$s</string>
+    <string name="world_hide_activity">隐藏地图活动提示</string>
+    <string name="world_show_activity">显示地图活动提示</string>
+    <string name="world_clock_apply">应用</string>
+</resources>

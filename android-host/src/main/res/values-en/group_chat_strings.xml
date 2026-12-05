@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="group_inbox">Group chats</string>
+    <string name="group_new">New group chat</string>
+    <string name="group_settings">Group settings</string>
+    <string name="group_name">Group name</string>
+    <string name="group_name_required">Enter a group name</string>
+    <string name="group_members">Choose group members</string>
+    <string name="group_members_required">Choose at least two characters</string>
+    <string name="group_member_count">%1$d characters</string>
+    <string name="group_reply_limit">Maximum replies per turn</string>
+    <string name="group_limit_one">1 reply</string>
+    <string name="group_limit_two">2 replies</string>
+    <string name="group_limit_three">3 replies</string>
+    <string name="group_respect_schedule">Consider character schedules</string>
+    <string name="group_rules">Group rules (optional)</string>
+    <string name="group_rules_hint">For example, give one practical suggestion when discussing practice</string>
+    <string name="group_create">Create group chat</string>
+    <string name="group_storage_error">Could not load or save the group chat</string>
+</resources>

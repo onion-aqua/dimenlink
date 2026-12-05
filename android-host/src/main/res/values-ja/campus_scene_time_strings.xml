@@ -1,0 +1,6 @@
+<resources>
+    <string name="campus_scene_time">学園のプレビュー時刻</string>
+    <string name="campus_scene_time_live">ワールドの時刻に合わせる</string>
+    <string name="campus_scene_time_sunrise">日の出 %1$s</string>
+    <string name="campus_scene_time_sunset">日の入り %1$s</string>
+</resources>

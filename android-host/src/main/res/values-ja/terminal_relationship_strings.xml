@@ -1,0 +1,35 @@
+<resources>
+    <string name="terminal_title">Linux ターミナル</string>
+    <string name="terminal_retry">再接続</string>
+    <string name="terminal_connecting">Termux に接続中…</string>
+    <string name="terminal_connected">Termux に接続済み</string>
+    <string name="terminal_unavailable">Linux 環境の設定コマンドを Termux で実行して、再接続してください。</string>
+    <string name="terminal_closed">セッションが終了しました。再接続で新しいシェルを開きます。</string>
+    <string name="relationship_title">キャラクター相関図</string>
+    <string name="relationship_settings_hint">現在の世界の人間関係を表示・編集</string>
+    <string name="relationship_select">キャラクターを選択</string>
+    <string name="relationship_center">全体を表示</string>
+    <string name="relationship_add_node">キャラクターを追加</string>
+    <string name="relationship_add_edge">関係を追加</string>
+    <string name="relationship_target">関係の相手を選択</string>
+    <string name="relationship_name">キャラクター名</string>
+    <string name="relationship_label">関係の説明</string>
+    <string name="relationship_address">呼び方（任意）</string>
+    <string name="relationship_save">保存</string>
+    <string name="relationship_remove">関係を削除</string>
+    <string name="relationship_required">入力してください</string>
+    <string name="relationship_save_error">人間関係を読み込み・保存できませんでした</string>
+    <string name="relationship_graph_hint">相関図。人物をタップし、ピンチで拡大縮小、ドラッグで移動します。</string>
+    <string name="relationship_add_menu">人物または関係を追加</string>
+    <string name="relationship_duplicate_edge">同じ向きの関係がすでにあります</string>
+    <string name="relationship_drag_hint">顔アイコンをタップすると直接の関係が強調され、余白をタップすると強調が解除されます。画面端の小さな顔アイコンをタップすると、その人物が中央に表示されます。顔アイコンをドラッグして移動し、背景のドラッグとピンチで表示を調整できます。ラベルをタップして編集し、端点を長押ししたままスライドして選びます。 空白を長押ししてカードから人物を追加し、顔アイコンを長押しして関係を作成できます。</string>
+    <string name="relationship_pick_card">追加するキャラクターカードを選択してください。</string>
+    <string name="relationship_all_added">すべてのカードが追加済みです。キャラクターカードで新規作成またはインポートできます。</string>
+    <string name="relationship_already_added">%1$s · 追加済み</string>
+    <string name="relationship_cards_error">カードを読み込めませんでした。開き直して再試行してください。</string>
+    <string name="relationship_from_target">%1$sからの関係を作成 · 相手を選択</string>
+    <string name="relationship_port_candidate">%1$s · %2$d/%3$d</string>
+    <string name="relationship_port_choose">指を離さず、上下または左右にスライドして端点を選択</string>
+    <string name="relationship_port_choose_horizontal">左右にスライドして選択、上下に引いて端点を移動</string>
+    <string name="relationship_port_choose_vertical">上下にスライドして選択、左右に引いて端点を移動</string>
+</resources>

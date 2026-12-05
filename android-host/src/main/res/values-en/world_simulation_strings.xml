@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="world_sim_heading">Autonomous life</string>
+    <string name="world_sim_enabled">World simulation</string>
+    <string name="world_sim_offline">Offline catch-up</string>
+    <string name="world_sim_routine">Daily activities</string>
+    <string name="world_sim_social">NPC social activities</string>
+    <string name="world_sim_relationships">Dynamic NPC relationships</string>
+    <string name="world_sim_memory">NPC personal memories</string>
+    <string name="world_sim_transfer">Share public experiences</string>
+    <string name="world_sim_timeline">Public life timeline</string>
+    <string name="world_sim_paid">Paid AI scene drafts</string>
+    <string name="world_sim_frequency">Social frequency</string>
+    <string name="world_sim_social_limit">Activities per character per day (0–4)</string>
+    <string name="world_sim_joint_training">Training together</string>
+    <string name="world_sim_training">Training</string>
+    <string name="world_sim_study">Studying</string>
+    <string name="world_sim_meal">Meal</string>
+    <string name="world_sim_shared_meal">Eating together</string>
+    <string name="world_sim_completed">Completed · %1$s</string>
+    <string name="world_sim_record">World life record</string>
+    <string name="world_sim_join">Join activity</string>
+</resources>

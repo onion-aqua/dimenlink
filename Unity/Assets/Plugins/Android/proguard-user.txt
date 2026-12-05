@@ -1,0 +1,4 @@
+# JNI/C# accesses these classes by their fully qualified names.
+-keep class com.campusshowcase.chat.CampusOnnxBridge { *; }
+-keep class com.campusshowcase.chat.CampusChatSecrets { *; }
+-keep class ai.onnxruntime.** { *; }

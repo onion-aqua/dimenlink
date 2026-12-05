@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="reply_lang_title">Reply Language</string>
+    <string name="reply_lang_reply">Reply language</string>
+    <string name="reply_lang_tts">TTS language</string>
+    <string name="reply_lang_narration">Narration and inner thought language</string>
+    <string name="reply_lang_follow_reply">Same as reply</string>
+    <string name="reply_lang_translation">Translation language</string>
+    <string name="reply_lang_only">Show translation only</string>
+    <string name="reply_lang_chinese">Chinese</string>
+    <string name="reply_lang_english">English</string>
+    <string name="reply_lang_japanese">Japanese</string>
+    <string name="reply_lang_off">Off</string>
+    <string name="reply_lang_connect">Connect a service in Settings first</string>
+    <string name="reply_lang_reload">Reload</string>
+    <string name="reply_lang_save">Save languages</string>
+    <string name="reply_lang_saved">Language settings saved</string>
+    <string name="reply_lang_loading">Loading languages…</string>
+    <string name="reply_lang_saving">Saving languages…</string>
+    <string name="reply_lang_load_error">Could not load languages. Check your service connection.</string>
+    <string name="reply_lang_save_error">Could not save languages. Try again.</string>
+    <string name="chat_ui_translated">Translation</string>
+    <string name="chat_ui_select_message">Select message: %1$s</string>
+</resources>

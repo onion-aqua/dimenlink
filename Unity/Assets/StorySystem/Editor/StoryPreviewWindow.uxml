@@ -1,0 +1,81 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements">
+    <ui:Style src="StoryPreviewWindow.uss" />
+    <ui:VisualElement class="story-preview">
+        <ui:VisualElement class="story-row story-toolbar">
+            <ui:Button name="showPreview" text="固定剧情" />
+            <ui:Button name="showGenerated" text="AI 剧情" />
+            <ui:Button name="showAssets" text="资源检查" />
+            <ui:Button name="openRelationships" text="Open Character Relationships" />
+        </ui:VisualElement>
+        <ui:ScrollView name="preview" class="story-page">
+            <ui:VisualElement name="fixedSource">
+                <uie:ObjectField name="scriptAsset" label="StoryScript 文件" />
+                <ui:TextField name="scriptId" label="剧本 ID" />
+            </ui:VisualElement>
+            <ui:VisualElement name="generatedSource" class="story-glass is-hidden">
+                <ui:VisualElement class="story-row">
+                    <ui:Label name="generatedStore" class="story-store-path story-wrap" />
+                    <ui:Button name="chooseGeneratedStore" text="选择剧情仓库" />
+                    <ui:Button name="refreshGenerated" text="刷新" />
+                </ui:VisualElement>
+                <ui:DropdownField name="generatedStory" label="生成剧本" />
+                <ui:DropdownField name="generatedRevision" label="版本" />
+                <ui:Label name="generatedNotice" class="story-wrap" />
+            </ui:VisualElement>
+            <ui:VisualElement class="story-row">
+                <ui:Button name="load" text="加载" />
+                <ui:Button name="play" text="播放" />
+                <ui:Button name="pause" text="暂停" />
+                <ui:Button name="resume" text="继续" />
+                <ui:Button name="stop" text="停止" />
+                <ui:Button name="skip" text="跳到下一节点" />
+                <ui:Button name="save" text="保存进度" />
+                <ui:Button name="restore" text="恢复进度" />
+            </ui:VisualElement>
+            <ui:Label name="status" class="story-status story-wrap" />
+            <ui:Label name="error" class="story-wrap" />
+            <ui:Label name="actor" class="story-wrap" />
+            <ui:Label name="node" class="story-node story-wrap" />
+            <ui:VisualElement name="choices" class="story-row is-hidden" />
+            <ui:VisualElement name="generatedDetails" class="is-hidden">
+                <ui:VisualElement class="story-glass">
+                    <ui:Label name="generatedTitle" class="story-generated-title story-wrap" />
+                    <ui:Label name="generatedScene" class="story-wrap" />
+                    <ui:Foldout name="generatedOutline" text="剧情大纲" value="true" />
+                    <ui:Foldout name="generatedGlobalPerformance" text="全场演出" value="false" />
+                </ui:VisualElement>
+                <ui:VisualElement class="story-row">
+                    <ui:Button name="saveGenerated" text="保存为新版本" />
+                    <ui:Button name="discardGenerated" text="还原未保存修改" />
+                </ui:VisualElement>
+                <ui:VisualElement name="generatedRevisionActions" class="story-glass">
+                    <ui:DropdownField name="generatedTtsMode" label="配音来源" />
+                    <ui:VisualElement class="story-row">
+                        <ui:Button name="regenerateStoryVoice" text="重生成全剧语音" />
+                        <ui:Button name="regenerateStoryCamera" text="重生成全场镜头" />
+                        <ui:Button name="rematchStoryAssets" text="重新匹配全剧资源" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+                <ui:VisualElement name="generatedLines" />
+            </ui:VisualElement>
+            <ui:Foldout text="最近轨道事件" value="true">
+                <ui:Label name="tracks" class="story-wrap" />
+            </ui:Foldout>
+            <ui:Foldout text="资源警告与剧情日志" value="true">
+                <ui:TextField name="diagnostics" multiline="true" class="story-log" />
+            </ui:Foldout>
+        </ui:ScrollView>
+        <ui:VisualElement name="assets" class="story-page is-hidden">
+            <ui:TextField name="assetSearch" label="查找资源" />
+            <ui:VisualElement class="story-row">
+                <ui:DropdownField name="assetType" />
+                <ui:DropdownField name="assetActor" />
+                <ui:DropdownField name="assetStatus" />
+                <ui:Button name="refreshAssets" text="刷新" />
+            </ui:VisualElement>
+            <ui:Label name="assetCount" class="story-wrap" />
+            <ui:ListView name="assetList" class="story-asset-list" />
+            <ui:TextField name="assetDetails" multiline="true" class="story-asset-details" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

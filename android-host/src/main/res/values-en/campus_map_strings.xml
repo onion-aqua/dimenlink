@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="campus_map_title">Campus map</string>
+    <string name="campus_map_present_people">%1$s, %2$s present</string>
+    <string name="campus_map_cards">Scene cards</string>
+    <string name="campus_map_show_navigation">Show navigation bar</string>
+    <string name="campus_map_gate">Front gate</string>
+    <string name="campus_map_courtyard">Courtyard</string>
+    <string name="campus_map_teaching">Classrooms</string>
+    <string name="campus_map_practice">Practice wing</string>
+    <string name="campus_map_venue">Concert hall</string>
+    <string name="campus_map_render">Scene preview</string>
+    <string name="campus_map_render_time">%1$s preview</string>
+    <string name="campus_map_explore">Explore</string>
+    <string name="campus_map_preview">View scene</string>
+    <string name="campus_map_unavailable">This location is temporarily unavailable</string>
+    <string name="campus_map_choose_place">Choose location</string>
+    <string name="campus_map_choose_view">Change view</string>
+    <string name="campus_map_auto_view">Choose a view for this time</string>
+    <string name="campus_map_clock_value">Scene time %1$s</string>
+    <string name="campus_map_season">Select season</string>
+    <string name="campus_map_season_spring">Spring</string>
+    <string name="campus_map_season_summer">Summer</string>
+    <string name="campus_map_season_autumn">Autumn</string>
+    <string name="campus_map_season_winter">Winter</string>
+    <string name="campus_map_season_automatic">Follow world date</string>
+    <string name="campus_map_manage_world">Manage worlds</string>
+</resources>

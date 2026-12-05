@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="group_info_title">聊天信息</string>
+    <string name="group_info_members">群成员</string>
+    <string name="group_info_invite">邀请</string>
+    <string name="group_info_remove">移除</string>
+    <string name="group_info_remark">群备注</string>
+    <string name="group_info_announcement">群公告</string>
+    <string name="group_info_manage">管理群</string>
+    <string name="group_info_rules_summary">群规与回复设置</string>
+    <string name="group_info_history">查找聊天记录</string>
+    <string name="group_info_unset">未设置</string>
+    <string name="group_tts_auto">群消息自动朗读</string>
+    <string name="group_tts_language">群消息朗读语言</string>
+    <string name="group_avatar_restore">使用成员头像</string>
+    <string name="group_history_continue_prompt">从选中的消息继续，现有聊天记录会保留。</string>
+    <string name="group_history_continue_message">从这条消息继续对话</string>
+</resources>

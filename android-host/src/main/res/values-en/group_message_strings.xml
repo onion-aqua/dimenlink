@@ -1,0 +1,5 @@
+<resources>
+    <string name="group_return_latest">Back to latest messages</string>
+    <string name="group_message_missing">This message is no longer available</string>
+    <string name="group_attachment_unsent">Attachment could not be sent. Return to the group and try again.</string>
+</resources>

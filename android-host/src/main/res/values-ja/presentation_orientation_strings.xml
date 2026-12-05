@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="presentation_rotate_to_portrait">縦画面に切り替え</string>
+    <string name="presentation_rotate_to_landscape">横画面に切り替え</string>
+</resources>

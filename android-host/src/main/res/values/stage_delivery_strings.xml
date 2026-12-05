@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="stage_prepare_title">正在准备场景</string>
+    <string name="stage_prepare_progress">正在准备场景 %1$d%%</string>
+    <string name="stage_prepare_failed">场景准备失败，请重试。</string>
+    <string name="stage_download_title">正在下载场景</string>
+    <string name="stage_download_progress">正在下载场景 %1$d%%</string>
+    <string name="stage_download_address_required">请在「设置 → 角色与世界 → 资源管理」填写场景资源地址。</string>
+    <string name="stage_download_failed">场景下载失败，请检查网络或资源地址后再进入。</string>
+</resources>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="stage_prepare_title">Preparing scene</string>
+    <string name="stage_prepare_progress">Preparing scene %1$d%%</string>
+    <string name="stage_prepare_failed">Could not prepare the scene. Try again.</string>
+    <string name="stage_download_title">Downloading scene</string>
+    <string name="stage_download_progress">Downloading scene %1$d%%</string>
+    <string name="stage_download_address_required">Set a scene download address in Settings → Characters &amp; World → Resource Management.</string>
+    <string name="stage_download_failed">Could not download the scene. Check the connection or download address, then try opening it again.</string>
+</resources>

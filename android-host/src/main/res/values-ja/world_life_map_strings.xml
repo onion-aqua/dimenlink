@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="world_local_clock">ワールド時刻 · %1$s</string>
+    <string name="world_activity_hint">誰かがいるようです</string>
+    <string name="world_activity_marker">%1$s ·</string>
+    <string name="world_activity_accessibility">%1$s、誰かがいるようです</string>
+    <string name="world_clock_settings">ワールド時刻の設定</string>
+    <string name="world_timezone">タイムゾーンを選択</string>
+    <string name="world_clock_zone_value">タイムゾーン · %1$s</string>
+    <string name="world_clock_follow">ワールド時計に合わせる</string>
+    <string name="world_clock_fixed">テスト時刻を設定</string>
+    <string name="world_clock_pick_date">日付を選択 · %1$s</string>
+    <string name="world_clock_pick_time">時刻を選択 · %1$s</string>
+    <string name="world_hide_activity">マップのヒントを非表示</string>
+    <string name="world_show_activity">マップのヒントを表示</string>
+    <string name="world_clock_apply">適用</string>
+</resources>

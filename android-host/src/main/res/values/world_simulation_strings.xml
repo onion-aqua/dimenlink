@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="world_sim_heading">自主生活</string>
+    <string name="world_sim_enabled">世界模拟</string>
+    <string name="world_sim_offline">离线补记</string>
+    <string name="world_sim_routine">日常活动</string>
+    <string name="world_sim_social">角色自主社交</string>
+    <string name="world_sim_relationships">角色动态关系</string>
+    <string name="world_sim_memory">角色生活记忆</string>
+    <string name="world_sim_transfer">共享可公开的经历</string>
+    <string name="world_sim_timeline">公开生活动态</string>
+    <string name="world_sim_paid">付费 AI 剧情候选</string>
+    <string name="world_sim_frequency">社交频率</string>
+    <string name="world_sim_social_limit">每个角色每日活动上限（0–4）</string>
+    <string name="world_sim_joint_training">正在共同训练</string>
+    <string name="world_sim_training">训练</string>
+    <string name="world_sim_study">学习</string>
+    <string name="world_sim_meal">用餐</string>
+    <string name="world_sim_shared_meal">一起用餐</string>
+    <string name="world_sim_completed">已完成 · %1$s</string>
+    <string name="world_sim_record">世界生活记录</string>
+    <string name="world_sim_join">加入活动</string>
+</resources>

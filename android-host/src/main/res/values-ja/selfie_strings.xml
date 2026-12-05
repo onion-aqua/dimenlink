@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="chat_selfie_service">画像生成</string>
+    <string name="chat_selfie_service_disabled">画像生成はオフです</string>
+    <string name="chat_selfie_service_active">%1$s を使用中</string>
+    <string name="chat_selfie_model">モデル ID</string>
+    <string name="chat_selfie_key_saved">API キーを保存済み</string>
+    <string name="chat_selfie_save">保存して有効にする</string>
+    <string name="chat_selfie_disable">画像生成をオフにする</string>
+    <string name="chat_selfie_request">自撮りをお願いする</string>
+    <string name="chat_selfie_prompt">自撮りを撮って送ってくれる？</string>
+    <string name="chat_selfie_photo">自撮り</string>
+    <string name="chat_selfie_generating">自撮りを生成中…</string>
+    <string name="chat_selfie_failed">自撮りを送信できませんでした</string>
+    <string name="chat_selfie_unavailable">自撮り生成を利用できません</string>
+</resources>

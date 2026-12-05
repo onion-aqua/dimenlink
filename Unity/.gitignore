@@ -1,0 +1,7 @@
+/ProjectSettings/*
+!/ProjectSettings/ProjectVersion.txt
+!/ProjectSettings/ProjectSettings.asset
+/Assets/DefaultVolumeProfile.asset*
+/Assets/UniversalRenderPipelineGlobalSettings.asset*
+/Build/
+/BuildReports/

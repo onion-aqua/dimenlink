@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="call_input_file">发送文件</string>
+    <string name="call_input_voice">语音输入</string>
+    <string name="call_input_voice_stop">停止语音输入</string>
+    <string name="call_input_dictating">正在听写…</string>
+</resources>

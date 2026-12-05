@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="inbox_add_menu">添加菜单</string>
+    <string name="inbox_create_group">创建群聊</string>
+    <string name="inbox_groups">群聊</string>
+    <string name="inbox_no_groups">暂无群聊</string>
+    <string name="inbox_pin">置顶</string>
+    <string name="inbox_unpin">取消置顶</string>
+    <string name="inbox_pinned">已置顶</string>
+    <string name="inbox_pin_limit">最多置顶 %1$d 个联系人</string>
+</resources>

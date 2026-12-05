@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="performance_title">パフォーマンスとエフェクト</string>
+    <string name="performance_summary">ガラス、シーン、照明、キャラクターの描画を調整</string>
+    <string name="performance_glass">Liquid Glass</string>
+    <string name="performance_glass_detail">ガラスの精細度</string>
+    <string name="performance_glass_detail_hint">背景のぼかしと屈折のサンプリング精度を調整します。</string>
+    <string name="performance_glass_cadence">ガラスの更新頻度</string>
+    <string name="performance_glass_cadence_hint">3D 画面のガラス背景を取得する頻度の上限を調整します。</string>
+    <string name="performance_cadence_low">30 Hz</string>
+    <string name="performance_cadence_standard">60 Hz</string>
+    <string name="performance_cadence_high">画面に同期</string>
+    <string name="performance_rendering">3D 描画</string>
+    <string name="performance_scene">シーン画質</string>
+    <string name="performance_scene_hint">描画解像度とアンチエイリアスを調整します。次に 3D 画面を開くと適用されます。</string>
+    <string name="performance_lighting">照明の精細度</string>
+    <string name="performance_lighting_hint">影の解像度と描画距離を調整します。</string>
+    <string name="performance_character">キャラクターのエフェクト</string>
+    <string name="performance_character_hint">省電力では追加の輪郭線をオフにします。</string>
+    <string name="performance_low">省電力</string>
+    <string name="performance_standard">標準</string>
+    <string name="performance_high">高精細</string>
+</resources>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="generated_story_title">AI Stories</string>
+    <string name="generated_story_import">Import Story Package</string>
+    <string name="generated_story_empty">Import a .campusstory package to play it here.</string>
+    <string name="generated_story_revision_count">%1$d revisions</string>
+    <string name="generated_story_voice_ready">Voice ready · %1$d lines</string>
+    <string name="generated_story_subtitles">Subtitles only</string>
+    <string name="generated_story_imported">Imported %1$s</string>
+    <string name="generated_story_play">Play</string>
+    <string name="generated_story_resume">Continue</string>
+    <string name="generated_story_versions">Imported revisions</string>
+    <string name="generated_story_selected">Selected</string>
+    <string name="generated_story_delete">Delete This Revision</string>
+    <string name="generated_story_playing">Playing</string>
+    <string name="generated_story_completed">Completed</string>
+    <string name="generated_story_progress">Progress %1$s</string>
+    <string name="generated_story_not_started">Not started</string>
+    <string name="generated_story_delete_confirm">Delete the local revision %2$s of %1$s?</string>
+    <string name="generated_story_importing">Importing and checking package…</string>
+    <string name="generated_story_deleting">Deleting revision…</string>
+    <string name="generated_story_import_failed">Could not import. %1$s</string>
+    <string name="generated_story_store_failed">Story library unavailable. %1$s</string>
+    <string name="generated_story_load_failed">Could not play story. %1$s</string>
+    <string name="generated_story_deleted">Deleted the selected local revision.</string>
+    <string name="generated_story_importing_done">Story package imported.</string>
+</resources>

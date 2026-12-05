@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="reply_lang_title">回复语言设置</string>
+    <string name="reply_lang_reply">回复语言</string>
+    <string name="reply_lang_tts">TTS 语言</string>
+    <string name="reply_lang_narration">旁白和心理活动语言</string>
+    <string name="reply_lang_follow_reply">跟随回复</string>
+    <string name="reply_lang_translation">翻译语言</string>
+    <string name="reply_lang_only">只显示翻译回复</string>
+    <string name="reply_lang_chinese">中文</string>
+    <string name="reply_lang_english">英语</string>
+    <string name="reply_lang_japanese">日语</string>
+    <string name="reply_lang_off">关闭</string>
+    <string name="reply_lang_connect">请先在设置中连接服务</string>
+    <string name="reply_lang_reload">重新读取</string>
+    <string name="reply_lang_save">保存语言设置</string>
+    <string name="reply_lang_saved">语言设置已保存</string>
+    <string name="reply_lang_loading">正在读取语言设置…</string>
+    <string name="reply_lang_saving">正在保存语言设置…</string>
+    <string name="reply_lang_load_error">无法读取语言设置，请检查服务连接</string>
+    <string name="reply_lang_save_error">无法保存语言设置，请重试</string>
+    <string name="chat_ui_translated">译文</string>
+    <string name="chat_ui_select_message">选择消息：%1$s</string>
+</resources>

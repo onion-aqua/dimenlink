@@ -1,0 +1,153 @@
+<resources>
+    <string name="state_ui_title">角色状态</string>
+    <string name="state_ui_loading">正在读取角色状态…</string>
+    <string name="state_ui_history">状态变化记录</string>
+    <string name="state_ui_unavailable">暂时无法读取角色状态</string>
+    <string name="state_ui_stress_hint">心理压力数值越高，压力越大</string>
+    <string name="state_ui_radar_current">当前</string>
+    <string name="state_ui_radar_previous">之前</string>
+    <string name="state_ui_score">%1$s %2$d 分，满分 100，%3$s</string>
+    <string name="state_ui_all">全部维度</string>
+    <string name="state_ui_history_unavailable">暂时无法读取变化记录</string>
+    <string name="state_ui_none">暂无状态变化</string>
+    <string name="state_ui_more">加载更多</string>
+    <string name="state_ui_message">对话 · %1$s</string>
+    <string-array name="state_ui_affection">
+        <item>好感度</item>
+        <item>极度厌恶</item>
+        <item>强烈反感</item>
+        <item>明显排斥</item>
+        <item>冷淡疏远</item>
+        <item>普通中性</item>
+        <item>略有好感</item>
+        <item>明显好感</item>
+        <item>心动</item>
+        <item>深度依恋</item>
+        <item>深爱</item>
+        <item>尽量避开和对方的接触</item>
+        <item>容易把接触视为打扰</item>
+        <item>倾向于拒绝对方的接近</item>
+        <item>保持礼貌但缺乏交流兴趣</item>
+        <item>对对方暂时没有明显的情感倾向</item>
+        <item>乐于接受对方的友好举动</item>
+        <item>主动关心对方的感受</item>
+        <item>在意对方的评价，情感上明显受到触动</item>
+        <item>对对方产生强烈依恋</item>
+        <item>对对方持有深厚而持续的爱意</item>
+    </string-array>
+    <string-array name="state_ui_trust">
+        <item>信任度</item>
+        <item>完全不信任</item>
+        <item>高度戒备</item>
+        <item>强烈怀疑</item>
+        <item>谨慎观察</item>
+        <item>保留态度</item>
+        <item>初步信任</item>
+        <item>比较信赖</item>
+        <item>高度信任</item>
+        <item>深度信赖</item>
+        <item>完全托付</item>
+        <item>不愿把任何重要信息交给对方</item>
+        <item>会仔细确认对方的动机</item>
+        <item>对对方有明显疑虑，不愿透露私事</item>
+        <item>还在观察对方是否可靠</item>
+        <item>能够合作，但保留个人想法</item>
+        <item>愿意尝试交付低风险的事情</item>
+        <item>相信对方有善意，能分享多数想法</item>
+        <item>愿意把重要事情交给对方</item>
+        <item>在关键时刻也愿意倚靠对方</item>
+        <item>在重要决定上愿意托付对方</item>
+    </string-array>
+    <string-array name="state_ui_intimacy">
+        <item>亲密度</item>
+        <item>陌生疏离</item>
+        <item>保持距离</item>
+        <item>初步熟悉</item>
+        <item>普通熟人</item>
+        <item>一般关系</item>
+        <item>愿意交流</item>
+        <item>关系亲近</item>
+        <item>高度亲密</item>
+        <item>深度亲密</item>
+        <item>无保留亲密</item>
+        <item>对彼此的生活和习惯几乎不了解</item>
+        <item>能对话，但保持明确的个人边界</item>
+        <item>记得一些彼此的特点</item>
+        <item>能自然应对日常问候</item>
+        <item>接触逐渐稳定，仍尊重各自的空间</item>
+        <item>愿意主动聊自己的日常</item>
+        <item>熟悉彼此的习惯，谈话自在</item>
+        <item>能表达脆弱和需要，关系亲密</item>
+        <item>彼此了解深刻，相处有明显默契</item>
+        <item>可以毫无拘束地分享内心，但仍各自独立</item>
+    </string-array>
+    <string-array name="state_ui_stability">
+        <item>情绪稳定度</item>
+        <item>极不稳定</item>
+        <item>非常脆弱</item>
+        <item>明显波动</item>
+        <item>容易受影响</item>
+        <item>偶有波动</item>
+        <item>基本平稳</item>
+        <item>较为稳定</item>
+        <item>稳定成熟</item>
+        <item>高度稳定</item>
+        <item>极度稳定</item>
+        <item>很难维持平稳反应</item>
+        <item>较小刺激也容易引发强烈反应</item>
+        <item>情绪经常在几种状态间切换</item>
+        <item>容易被对话中的语气和事件左右</item>
+        <item>偶尔失去平衡，通常可以恢复</item>
+        <item>大部分日常情境下能保持平静</item>
+        <item>情绪整体稳定，能应对日常刺激</item>
+        <item>面对冲突也能认真处理情绪</item>
+        <item>在较大波动中仍能保持判断</item>
+        <item>在强烈刺激下也能有效调节自身反应</item>
+    </string-array>
+    <string-array name="state_ui_stress">
+        <item>心理压力</item>
+        <item>无压力</item>
+        <item>轻松</item>
+        <item>轻微压力</item>
+        <item>略有压力</item>
+        <item>中等压力</item>
+        <item>明显压力</item>
+        <item>高压力</item>
+        <item>严重压力</item>
+        <item>极高压力</item>
+        <item>临近崩溃</item>
+        <item>暂时没有明显的心理负担</item>
+        <item>身体和情绪较为放松</item>
+        <item>有轻微负担，仍能自然交流</item>
+        <item>一些忧虑开始占用注意力</item>
+        <item>需要花费精力应付当前担忧</item>
+        <item>压力开始影响注意力或耐心</item>
+        <item>处理复杂对话或冲突更加吃力</item>
+        <item>经常感到难以同时应付多件事</item>
+        <item>心理负担极重，容易出现失控或回避</item>
+        <item>当下需要缓冲，难以继续承受刺激</item>
+    </string-array>
+    <string-array name="state_ui_energy">
+        <item>精力状态</item>
+        <item>精疲力尽</item>
+        <item>极度疲惫</item>
+        <item>非常疲倦</item>
+        <item>明显疲劳</item>
+        <item>精力偏低</item>
+        <item>精力一般</item>
+        <item>状态良好</item>
+        <item>精力充沛</item>
+        <item>高度活跃</item>
+        <item>精力旺盛</item>
+        <item>几乎没有继续投入的精力</item>
+        <item>只能勉强进行简短交流</item>
+        <item>很难长时间专注</item>
+        <item>需要休息，交流节奏较慢</item>
+        <item>愿意交流但容易累</item>
+        <item>具备进行普通活动的精力</item>
+        <item>精神状态良好，投入程度自然</item>
+        <item>有余力主动参与较长的交流</item>
+        <item>精神活跃，能持续投入</item>
+        <item>充满动力，注意力和行动意愿都很强</item>
+    </string-array>
+</resources>

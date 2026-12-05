@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="asr_title">端末内の音声認識</string>
+    <string name="asr_settings_hint">通話と音声メッセージの文字起こしを調整</string>
+    <string name="asr_model_download">オフライン音声認識モデルをダウンロード（239 MB）</string>
+    <string name="asr_model_ready">オフライン音声認識モデルを利用できます</string>
+    <string name="asr_model_downloading">オフライン音声認識モデルをダウンロード中 · %1$d%%</string>
+    <string name="asr_model_preparing_note">音声認識モデルのダウンロード後に文字起こしを開始します</string>
+    <string name="asr_model_retry">モデルのダウンロードに失敗しました。タップして再試行できます。</string>
+    <string name="asr_model_unavailable">端末内の音声認識を利用できません。文字入力を使うか、設定でモデルのダウンロードを再試行してください。</string>
+    <string name="asr_model_note_unavailable">文字起こしを利用できません。録音を再生して、文字を入力できます。</string>
+    <string name="asr_language">認識言語</string>
+    <string name="asr_call_pause">通話の無音時間</string>
+    <string name="asr_note_pause">音声メッセージの無音時間</string>
+    <string name="asr_pcm">診断用音声を保存</string>
+    <string name="asr_pcm_hint">各モードの最新の元音声と処理後の PCM を端末に各５分まで保存します。通話の元音声は Android AudioRecord から取得します。</string>
+    <string name="asr_vocab">固有名詞の補正</string>
+    <string name="asr_vocab_hint">１行に１件入力します。誤認識=正しい語句、または キャラクター名／会話名|誤認識=正しい語句。</string>
+    <string-array name="asr_languages">
+        <item>自動認識</item>
+        <item>中国語（普通話）</item>
+        <item>広東語</item>
+        <item>英語</item>
+        <item>日本語</item>
+        <item>韓国語</item>
+    </string-array>
+</resources>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="world_ui_dressing_room">更衣室</string>
+    <string name="wardrobe_loading">正在载入角色</string>
+    <string name="wardrobe_trying">正在试穿…</string>
+    <string name="wardrobe_outfit_unavailable">暂时无法试穿这套服装</string>
+    <string name="wardrobe_unavailable">暂时无法打开更衣室</string>
+    <string name="wardrobe_reset_view">重置视角</string>
+    <string name="wardrobe_entering">走向更衣间</string>
+    <string name="wardrobe_exiting">正在走出更衣间</string>
+    <string name="wardrobe_reveal">展示新服装</string>
+    <string name="wardrobe_wearing">已穿上</string>
+    <string name="wardrobe_casual">日常服</string>
+    <string name="wardrobe_uniform">校服</string>
+    <string name="wardrobe_training">训练服</string>
+    <string name="wardrobe_special">特别服装</string>
+    <string name="wardrobe_style">造型 %1$s</string>
+    <string name="wardrobe_import_pack">导入服装包</string>
+    <string name="wardrobe_pack_loading">正在导入服装包…</string>
+    <string name="wardrobe_pack_added">服装包已导入</string>
+    <string name="wardrobe_pack_error">无法读取服装包</string>
+    <string name="wardrobe_pack_partial">部分服装包导入失败</string>
+    <string name="wardrobe_sets">整套搭配</string>
+    <string name="wardrobe_presets">预设</string>
+    <string name="wardrobe_my_looks">我的搭配</string>
+    <string name="wardrobe_my_looks_empty">点下方的保存按钮，保存你的第一套搭配。</string>
+    <string name="wardrobe_named_look">搭配 %1$d</string>
+    <string name="wardrobe_full_view">缩小到全身</string>
+    <string name="wardrobe_reset_look">重置搭配</string>
+    <string name="wardrobe_reset_question">重置搭配？</string>
+    <string name="wardrobe_save_look">保存搭配</string>
+    <string name="wardrobe_save_question">保存当前搭配？</string>
+    <string name="wardrobe_discard_question">放弃试穿的搭配？</string>
+    <string name="wardrobe_continue">继续编辑</string>
+    <string name="wardrobe_discard">放弃修改</string>
+    <string name="wardrobe_look_saved">搭配已保存</string>
+    <string name="wardrobe_look_save_failed">暂时无法保存搭配</string>
+    <string name="wardrobe_look_missing">缺少这套搭配的服装资源</string>
+    <string name="wardrobe_preview_only">仅预览</string>
+    <string name="wardrobe_default_head">服装默认头部</string>
+    <string name="wardrobe_preview_body">服装</string>
+    <string name="wardrobe_preview_head">头部</string>
+    <string name="wardrobe_preview_empty">这个角色暂无此类预览</string>
+    <string name="wardrobe_preview_error">无法读取预览目录</string>
+    <string name="wardrobe_preview_downloading">正在下载预览</string>
+    <string name="wardrobe_preview_retry">下载失败，点击重试</string>
+</resources>

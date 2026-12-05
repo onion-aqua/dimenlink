@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="group_info_title">チャット情報</string>
+    <string name="group_info_members">メンバー</string>
+    <string name="group_info_invite">招待</string>
+    <string name="group_info_remove">削除</string>
+    <string name="group_info_remark">グループの別名</string>
+    <string name="group_info_announcement">グループのお知らせ</string>
+    <string name="group_info_manage">グループ管理</string>
+    <string name="group_info_rules_summary">ルールと返信設定</string>
+    <string name="group_info_history">トーク履歴を検索</string>
+    <string name="group_info_unset">未設定</string>
+    <string name="group_tts_auto">グループの返信を自動で読み上げる</string>
+    <string name="group_tts_language">グループの読み上げ言語</string>
+    <string name="group_avatar_restore">メンバーのアイコンを使用</string>
+    <string name="group_history_continue_prompt">選択したメッセージから会話を続けます。これまでの履歴は保持されます。</string>
+    <string name="group_history_continue_message">このメッセージから会話を続ける</string>
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="call_input_file">Send a file</string>
+    <string name="call_input_voice">Dictate</string>
+    <string name="call_input_voice_stop">Stop dictation</string>
+    <string name="call_input_dictating">Listening for dictation…</string>
+</resources>

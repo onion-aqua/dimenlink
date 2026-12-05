@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="world_ui_dressing_room">Dressing Room</string>
+    <string name="wardrobe_loading">Loading character</string>
+    <string name="wardrobe_trying">Trying on…</string>
+    <string name="wardrobe_outfit_unavailable">This outfit could not be loaded</string>
+    <string name="wardrobe_unavailable">Could not open the dressing room</string>
+    <string name="wardrobe_reset_view">Reset view</string>
+    <string name="wardrobe_entering">Walking to the fitting booth</string>
+    <string name="wardrobe_exiting">Stepping out</string>
+    <string name="wardrobe_reveal">Showing the new outfit</string>
+    <string name="wardrobe_wearing">Wearing</string>
+    <string name="wardrobe_casual">Casual Wear</string>
+    <string name="wardrobe_uniform">School Uniform</string>
+    <string name="wardrobe_training">Training Wear</string>
+    <string name="wardrobe_special">Special Outfit</string>
+    <string name="wardrobe_style">Outfit %1$s</string>
+    <string name="wardrobe_import_pack">Import outfit packs</string>
+    <string name="wardrobe_pack_loading">Importing outfit packs…</string>
+    <string name="wardrobe_pack_added">Outfit packs imported</string>
+    <string name="wardrobe_pack_error">Couldn’t read the outfit pack</string>
+    <string name="wardrobe_pack_partial">Some outfit packs could not be imported</string>
+    <string name="wardrobe_sets">Outfits</string>
+    <string name="wardrobe_presets">Presets</string>
+    <string name="wardrobe_my_looks">My looks</string>
+    <string name="wardrobe_my_looks_empty">Use the save button to keep your first look.</string>
+    <string name="wardrobe_named_look">Look %1$d</string>
+    <string name="wardrobe_full_view">Zoom out to full body</string>
+    <string name="wardrobe_reset_look">Reset outfit</string>
+    <string name="wardrobe_reset_question">Reset outfit?</string>
+    <string name="wardrobe_save_look">Save outfit</string>
+    <string name="wardrobe_save_question">Save this outfit?</string>
+    <string name="wardrobe_discard_question">Discard the outfit you tried on?</string>
+    <string name="wardrobe_continue">Keep editing</string>
+    <string name="wardrobe_discard">Discard</string>
+    <string name="wardrobe_look_saved">Outfit saved</string>
+    <string name="wardrobe_look_save_failed">Could not save outfit</string>
+    <string name="wardrobe_look_missing">Resources for this outfit are missing</string>
+    <string name="wardrobe_preview_only">Preview only</string>
+    <string name="wardrobe_default_head">Outfit default</string>
+    <string name="wardrobe_preview_body">Outfits</string>
+    <string name="wardrobe_preview_head">Head</string>
+    <string name="wardrobe_preview_empty">No previews for this character and category</string>
+    <string name="wardrobe_preview_error">Could not load the preview catalog</string>
+    <string name="wardrobe_preview_downloading">Downloading preview</string>
+    <string name="wardrobe_preview_retry">Download failed. Tap to retry</string>
+</resources>

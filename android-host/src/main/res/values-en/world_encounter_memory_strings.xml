@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="world_encounter_card_title">World encounter</string>
+    <string name="world_encounter_card_detail">%1$s · %2$s</string>
+    <string name="world_encounter_card_saved">Saved</string>
+    <string name="world_encounter_card_pending">Pending sync</string>
+    <string name="world_encounter_show_lines">Show encounter dialogue</string>
+    <string name="world_encounter_hide_lines">Hide encounter dialogue</string>
+    <string name="world_encounter_no_lines">No dialogue was saved for this encounter.</string>
+</resources>

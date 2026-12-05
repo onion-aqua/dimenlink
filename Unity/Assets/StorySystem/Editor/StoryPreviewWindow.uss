@@ -1,0 +1,103 @@
+.story-preview {
+    flex-grow: 1;
+    padding: 10px;
+}
+
+.story-page {
+    flex-grow: 1;
+}
+
+.story-toolbar {
+    margin-bottom: 8px;
+}
+
+.story-row {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.story-row > Button,
+.story-row > DropdownField {
+    margin-right: 5px;
+    margin-bottom: 4px;
+}
+
+.story-glass {
+    padding: 10px;
+    margin-bottom: 8px;
+    border-radius: 10px;
+    border-width: 1px;
+    border-color: rgba(212, 240, 255, 0.20);
+    background-color: rgba(212, 240, 255, 0.08);
+}
+
+.story-light .story-glass {
+    border-color: rgba(72, 110, 142, 0.22);
+    background-color: rgba(239, 249, 255, 0.70);
+}
+
+.story-selected-tab {
+    background-color: rgba(135, 216, 255, 0.27);
+}
+
+.story-store-path {
+    flex-grow: 1;
+    min-width: 0;
+    margin-right: 6px;
+    margin-bottom: 4px;
+}
+
+.story-generated-title {
+    font-size: 16px;
+    -unity-font-style: bold;
+}
+
+.story-generated-line {
+    min-height: 42px;
+    margin-top: 3px;
+    margin-bottom: 4px;
+}
+
+.story-generated-detail {
+    margin-bottom: 6px;
+}
+
+.story-status {
+    margin-top: 8px;
+    -unity-font-style: bold;
+}
+
+.story-wrap {
+    white-space: normal;
+}
+
+.story-node {
+    margin-top: 8px;
+    margin-bottom: 8px;
+}
+
+.story-log {
+    height: 170px;
+}
+
+.story-asset-list {
+    flex-grow: 1;
+    min-height: 110px;
+    margin-top: 6px;
+    margin-bottom: 8px;
+}
+
+.story-asset-row {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    -unity-text-align: middle-left;
+}
+
+.story-asset-details {
+    height: 128px;
+}
+
+.is-hidden {
+    display: none;
+}

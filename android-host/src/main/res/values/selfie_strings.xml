@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="chat_selfie_service">图片生成</string>
+    <string name="chat_selfie_service_disabled">图片生成未启用</string>
+    <string name="chat_selfie_service_active">已启用 %1$s</string>
+    <string name="chat_selfie_model">模型 ID</string>
+    <string name="chat_selfie_key_saved">API Key 已保存</string>
+    <string name="chat_selfie_save">保存并启用</string>
+    <string name="chat_selfie_disable">关闭图片生成</string>
+    <string name="chat_selfie_request">请 TA 自拍</string>
+    <string name="chat_selfie_prompt">给我拍张自拍吧</string>
+    <string name="chat_selfie_photo">自拍</string>
+    <string name="chat_selfie_generating">自拍生成中…</string>
+    <string name="chat_selfie_failed">这张自拍暂时发不出来</string>
+    <string name="chat_selfie_unavailable">当前没有可用的自拍服务</string>
+</resources>

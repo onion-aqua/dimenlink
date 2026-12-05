@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="narrative_archive">Story archive</string>
+    <string name="narrative_empty">No visible stories yet.</string>
+    <string name="narrative_completed">Completed</string>
+    <string name="narrative_accept">Accept invitation</string>
+    <string name="narrative_modify">Edit appointment</string>
+    <string name="narrative_decline">Decline</string>
+    <string name="narrative_later">Decide later</string>
+    <string name="narrative_enter">Enter scene</string>
+    <string name="narrative_explain">Explain in chat</string>
+    <string name="narrative_continue">Continue</string>
+    <string name="narrative_choice_unavailable">This story choice is currently unavailable.</string>
+    <string name="narrative_enabled">Dynamic narrative director</string>
+    <string name="narrative_planning">Paid AI story planning</string>
+    <string name="narrative_available">Available</string>
+    <string name="narrative_booked">Booked</string>
+    <string name="narrative_underway">In progress</string>
+    <string name="narrative_expired">Expired</string>
+    <string name="narrative_closed">Closed</string>
+    <string name="narrative_reconfirm_notice">The original appointment is unavailable. Confirm a new time.</string>
+    <string name="narrative_reconfirm">Reconfirm appointment</string>
+    <string name="narrative_discussion_recorded">Conversation recorded</string>
+    <string name="narrative_before_message_actions">Keep this message and undo its subsequent story actions</string>
+    <string name="narrative_details">View story details</string>
+    <string name="narrative_details_empty">There are no story records available on this branch.</string>
+    <string name="narrative_player">You</string>
+    <string name="narrative_sources">Evidence and sources</string>
+    <string name="narrative_source_encounter">Presented encounter</string>
+    <string name="narrative_source_chat">Completed conversation</string>
+    <string name="narrative_source_world">Public world activity</string>
+    <string name="narrative_source_appointment">Original appointment</string>
+    <string name="narrative_close_details">Close</string>
+    <string name="narrative_performance_receipts">Performance receipts: %1$d</string>
+</resources>

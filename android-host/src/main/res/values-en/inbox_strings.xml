@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="inbox_add_menu">Add menu</string>
+    <string name="inbox_create_group">Create group chat</string>
+    <string name="inbox_groups">Groups</string>
+    <string name="inbox_no_groups">No group chats</string>
+    <string name="inbox_pin">Pin</string>
+    <string name="inbox_unpin">Unpin</string>
+    <string name="inbox_pinned">Pinned</string>
+    <string name="inbox_pin_limit">You can pin up to %1$d contacts</string>
+</resources>

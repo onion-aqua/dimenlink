@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="group_chat_content_empty">グループにまだメッセージがありません</string>
+    <string name="group_chat_content_mention">メンバーをメンション</string>
+    <string name="group_chat_content_waiting">メンバーの返信を待っています…</string>
+    <string name="group_chat_content_replying">%1$s が返信中…</string>
+    <string name="group_chat_content_quiet">今回はメンバーからの返信がありません</string>
+    <string name="group_chat_content_reply_error">返信を読み込めませんでした</string>
+    <string name="group_chat_content_history_error">グループの履歴を読み込めませんでした</string>
+    <string name="group_chat_content_limit">1 件につき %1$d 文字まで入力できます</string>
+</resources>

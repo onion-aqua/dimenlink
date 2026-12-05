@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="story_open">剧情</string>
+    <string name="story_select">选择剧情</string>
+    <string name="story_kotone">藤田琴音</string>
+    <string name="story_dual">紫云清夏与舞蹈教练</string>
+    <string name="story_unavailable">剧情暂时无法载入</string>
+</resources>

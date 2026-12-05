@@ -1,0 +1,13 @@
+AndroidLiquidGlass 2.0.0-alpha03
+Copyright 2025 Kyant
+Apache License 2.0
+
+Rounded-rectangle lens and highlight shaders are from Shaders.kt.
+Control rendering and catalog interactions are adapted for Android Views.
+
+AndroidLiquidGlass 2.0.1
+Copyright 2025 Kyant
+Apache License 2.0
+
+Catalog dialogue and bottom tabs material parameters and the lens calculation
+are adapted for the Unity URP story captions and playback controls.

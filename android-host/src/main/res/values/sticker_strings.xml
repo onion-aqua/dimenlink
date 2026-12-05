@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="chat_stickers">表情包</string>
+    <string name="chat_stickers_close">收起表情包</string>
+    <string name="chat_sticker_message">发了一张表情：%1$s</string>
+</resources>

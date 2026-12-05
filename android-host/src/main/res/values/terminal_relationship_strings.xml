@@ -1,0 +1,35 @@
+<resources>
+    <string name="terminal_title">Linux 终端</string>
+    <string name="terminal_retry">重连</string>
+    <string name="terminal_connecting">正在连接 Termux…</string>
+    <string name="terminal_connected">Termux 已连接</string>
+    <string name="terminal_unavailable">请在「Linux 环境」复制并运行安装命令，然后重连。</string>
+    <string name="terminal_closed">会话已结束，点重连开启新会话。</string>
+    <string name="relationship_title">人物关系图</string>
+    <string name="relationship_settings_hint">浏览和编辑当前世界的人物关系</string>
+    <string name="relationship_select">选择人物</string>
+    <string name="relationship_center">回到全图</string>
+    <string name="relationship_add_node">新增人物</string>
+    <string name="relationship_add_edge">创建关系</string>
+    <string name="relationship_target">选择关系指向的人物</string>
+    <string name="relationship_name">人物名称</string>
+    <string name="relationship_label">关系描述</string>
+    <string name="relationship_address">称呼（可选）</string>
+    <string name="relationship_save">保存</string>
+    <string name="relationship_remove">拆除关系</string>
+    <string name="relationship_required">请填写此项</string>
+    <string name="relationship_save_error">无法读取或保存人物关系</string>
+    <string name="relationship_graph_hint">人物关系网络，点选人物，双指缩放，拖动平移。</string>
+    <string name="relationship_add_menu">添加人物或关系</string>
+    <string name="relationship_duplicate_edge">这两个节点之间已有同方向的连线</string>
+    <string name="relationship_drag_hint">点头像高亮直接关系，点空白清除高亮。点屏幕边缘的小头像定位人物。拖动头像调整位置，拖动空白平移，双指缩放。点连线标签编辑，长按圆点滑动选择接点。长按空白处从人物卡添加人物，长按头像创建关系。</string>
+    <string name="relationship_pick_card">选择要加入关系图的人物卡</string>
+    <string name="relationship_all_added">当前人物卡都已在图中。在「人物卡」新建或导入后，可在这里添加。</string>
+    <string name="relationship_already_added">%1$s · 已在图中</string>
+    <string name="relationship_cards_error">人物卡加载失败，请重新打开重试。</string>
+    <string name="relationship_from_target">从%1$s创建关系 · 选择对象</string>
+    <string name="relationship_port_candidate">%1$s · %2$d/%3$d</string>
+    <string name="relationship_port_choose">按住手指，上下或左右滑动选择接点</string>
+    <string name="relationship_port_choose_horizontal">左右滑动换接点，上下拖出线头</string>
+    <string name="relationship_port_choose_vertical">上下滑动换接点，左右拖出线头</string>
+</resources>

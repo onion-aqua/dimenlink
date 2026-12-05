@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="chat_selfie_service">Image generation</string>
+    <string name="chat_selfie_service_disabled">Image generation is off</string>
+    <string name="chat_selfie_service_active">Using %1$s</string>
+    <string name="chat_selfie_model">Model ID</string>
+    <string name="chat_selfie_key_saved">API key saved</string>
+    <string name="chat_selfie_save">Save and enable</string>
+    <string name="chat_selfie_disable">Turn off image generation</string>
+    <string name="chat_selfie_request">Ask for a selfie</string>
+    <string name="chat_selfie_prompt">Can you take a selfie for me?</string>
+    <string name="chat_selfie_photo">Selfie</string>
+    <string name="chat_selfie_generating">Generating selfie…</string>
+    <string name="chat_selfie_failed">The selfie could not be sent</string>
+    <string name="chat_selfie_unavailable">Selfie generation is unavailable</string>
+</resources>

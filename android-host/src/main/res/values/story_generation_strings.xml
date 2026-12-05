@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="story_generation_open">生成剧情</string>
+    <string name="story_generation_no_options">暂时没有可用的人物或场景。</string>
+    <string name="story_generation_failed_code">%1$s（%2$s）</string>
+    <string name="story_generation_synopsis">剧情梗概</string>
+    <string name="story_generation_synopsis_hint">例如，放学后清夏在操场遇到教练，两人聊起下一次演出。</string>
+    <string name="story_generation_synopsis_required">请输入剧情梗概。</string>
+    <string name="story_generation_cast">登场人物</string>
+    <string name="story_generation_cast_outfit">%1$s · %2$s</string>
+    <string name="story_generation_cast_required">请选择至少一名登场人物。</string>
+    <string name="story_generation_add_actor">添加人物</string>
+    <string name="story_generation_remove_actor">移除此人</string>
+    <string name="story_generation_outfit">选择服装</string>
+    <string name="story_generation_place">发生地点</string>
+    <string name="story_generation_place_value">地点 · %1$s</string>
+    <string name="story_generation_time">发生时间</string>
+    <string name="story_generation_time_value">时间 · %1$s</string>
+    <string name="story_generation_noon">中午</string>
+    <string name="story_generation_language">语言设置</string>
+    <string name="story_generation_submit">开始生成</string>
+    <string name="story_generation_running">正在生成剧情并校验演出资源…</string>
+    <string name="story_generation_preparing_voice">正在准备剧情语音…</string>
+    <string name="story_generation_failed">生成剧情失败，请重试。</string>
+    <string name="story_generation_ready">剧情已生成，可以开始播放。</string>
+    <string name="story_generation_chat_model_required">请先在聊天的模型设置中配置并启用对话模型。</string>
+    <string name="story_generation_chat_model_unauthorized">当前聊天模型未通过认证，请检查聊天的模型设置。</string>
+    <string name="story_generation_shortened">后续剧情未能完整生成，已保存可播放的部分。</string>
+</resources>

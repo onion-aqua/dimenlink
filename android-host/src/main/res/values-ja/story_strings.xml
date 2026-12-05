@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="story_open">ストーリー</string>
+    <string name="story_select">ストーリーを選ぶ</string>
+    <string name="story_kotone">藤田ことね</string>
+    <string name="story_dual">紫雲清夏とダンストレーナー</string>
+    <string name="story_unavailable">ストーリーを読み込めませんでした</string>
+</resources>

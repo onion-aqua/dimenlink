@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="encounter_present">场景中的人物</string>
+    <string name="encounter_empty">现在可以自由探索</string>
+    <string name="encounter_actor_failed">暂时无法显示角色</string>
+    <string name="encounter_actor_unavailable">暂不可互动</string>
+    <string name="encounter_actor_busy">正在忙</string>
+    <string name="encounter_talk">搭话</string>
+    <string name="encounter_actor_select">查看</string>
+    <string name="encounter_actor_action">%1$s · %2$s</string>
+    <string name="encounter_coach">舞蹈教练</string>
+    <string name="encounter_preparing">正在准备互动…</string>
+    <string name="encounter_generating">正在组织回复…</string>
+    <string name="encounter_playing">演出中</string>
+    <string name="encounter_reply">你想说什么？</string>
+    <string name="encounter_partner_depart">请%1$s暂时离开</string>
+    <string name="encounter_partner_return">请%1$s回来</string>
+    <string name="encounter_roster_updating">正在更新在场角色…</string>
+    <string name="encounter_roster_failed">角色未能换位，请重试。</string>
+    <string name="encounter_generation_failed">回复生成失败，可以重试。</string>
+    <string name="encounter_playback_failed">演出中断，可以重试。</string>
+    <string name="encounter_ending">正在结束偶遇…</string>
+    <string name="encounter_hint">说点什么</string>
+    <string name="encounter_send">发送</string>
+    <string name="encounter_retry">重试</string>
+    <string name="encounter_end">结束</string>
+    <string name="encounter_history_title">历史记录</string>
+    <string name="encounter_history_empty">还没有对话记录</string>
+    <string name="encounter_history_timeline">对话刻度</string>
+    <string name="encounter_history_you">你</string>
+    <string name="encounter_history_character">角色</string>
+    <string name="encounter_history_favorite">收藏当前对白</string>
+    <string name="encounter_history_unfavorite">取消收藏当前对白</string>
+    <string name="encounter_ground">操场</string>
+    <string name="encounter_timezone">世界时区</string>
+    <string name="encounter_timezone_hint">输入时区名称，如 Asia/Tokyo</string>
+    <string name="encounter_timezone_error">无效的时区</string>
+    <string name="encounter_presence_hint">附近有人活动</string>
+    <string name="encounter_debug_clock">世界时间（调试）</string>
+    <string name="encounter_debug_clock_hint">输入当地时间，如 2026-11-27T16:30。留空恢复现实时间。</string>
+    <string name="encounter_debug_clock_error">无效的时间</string>
+</resources>

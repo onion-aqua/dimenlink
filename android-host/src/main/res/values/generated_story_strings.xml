@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="generated_story_title">AI 剧情</string>
+    <string name="generated_story_import">导入剧情包</string>
+    <string name="generated_story_empty">导入 .campusstory 发布包后，可在这里播放。</string>
+    <string name="generated_story_revision_count">%1$d 个版本</string>
+    <string name="generated_story_voice_ready">语音就绪 · %1$d 句</string>
+    <string name="generated_story_subtitles">字幕模式</string>
+    <string name="generated_story_imported">导入于 %1$s</string>
+    <string name="generated_story_play">开始播放</string>
+    <string name="generated_story_resume">继续播放</string>
+    <string name="generated_story_versions">已导入版本</string>
+    <string name="generated_story_selected">当前选择</string>
+    <string name="generated_story_delete">删除此版本</string>
+    <string name="generated_story_playing">正在播放</string>
+    <string name="generated_story_completed">已播放完成</string>
+    <string name="generated_story_progress">进度 %1$s</string>
+    <string name="generated_story_not_started">未开始</string>
+    <string name="generated_story_delete_confirm">删除《%1$s》的本地版本 %2$s？</string>
+    <string name="generated_story_importing">正在导入并检查剧情包…</string>
+    <string name="generated_story_deleting">正在删除此版本…</string>
+    <string name="generated_story_import_failed">导入失败。%1$s</string>
+    <string name="generated_story_store_failed">剧情库暂时无法使用。%1$s</string>
+    <string name="generated_story_load_failed">剧情无法播放。%1$s</string>
+    <string name="generated_story_deleted">已删除选中的本地版本。</string>
+    <string name="generated_story_importing_done">已导入剧情包。</string>
+</resources>

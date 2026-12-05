@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="group_inbox">グループチャット</string>
+    <string name="group_new">グループを作成</string>
+    <string name="group_settings">グループ設定</string>
+    <string name="group_name">グループ名</string>
+    <string name="group_name_required">グループ名を入力してください</string>
+    <string name="group_members">メンバーを選ぶ</string>
+    <string name="group_members_required">キャラクターを2人以上選んでください</string>
+    <string name="group_member_count">キャラクター %1$d 人</string>
+    <string name="group_reply_limit">1回の返信人数の上限</string>
+    <string name="group_limit_one">1人</string>
+    <string name="group_limit_two">2人</string>
+    <string name="group_limit_three">3人</string>
+    <string name="group_respect_schedule">キャラクターの予定を考慮</string>
+    <string name="group_rules">グループルール（任意）</string>
+    <string name="group_rules_hint">例：練習の話では具体的な提案を一つ出す</string>
+    <string name="group_create">グループを作成</string>
+    <string name="group_storage_error">グループチャットを読み込むか保存できませんでした</string>
+</resources>

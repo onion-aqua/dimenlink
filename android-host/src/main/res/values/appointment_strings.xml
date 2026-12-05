@@ -1,0 +1,24 @@
+<resources>
+    <string name="life_proposal_waiting">角色已到场等候</string>
+    <string name="life_proposal_checked_in">你已到场</string>
+    <string name="life_proposal_missed">角色已等候，你未赴约</string>
+    <string name="life_proposal_unavailable">角色未能到场</string>
+    <string name="life_event_durability_enable">恢复未过期的世界事件</string>
+    <string name="life_no_contact_enable">久未联系时主动问候</string>
+    <string name="life_message_saved">消息已存入会话</string>
+    <string name="life_world_contact_enable">根据世界活动主动联系</string>
+    <string name="life_appointment_enable">见面预约</string>
+    <string name="life_appointment_place">见面地点</string>
+    <string name="life_appointment_contact_only">仅联系提醒</string>
+    <string name="life_appointment_conflict">请选择将来的时段，并核对角色日程与地点容量</string>
+    <string name="life_proposal_enable">AI 见面邀请</string>
+    <string name="life_multi_appointment_enable">多个未来预约</string>
+    <string name="life_proposal_confirmed">已确认</string>
+    <string name="life_proposal_cancelled">已拒绝或取消</string>
+    <string name="life_proposal_completed">已完成</string>
+    <string name="life_proposal_expired">已过期</string>
+    <string name="life_proposal_pending">待确认</string>
+    <string name="life_proposal_accept">接受</string>
+    <string name="life_proposal_edit">修改</string>
+    <string name="life_proposal_reject">拒绝</string>
+</resources>

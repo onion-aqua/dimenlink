@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="campus_map_title">学園マップ</string>
+    <string name="campus_map_present_people">%1$s、%2$sがいます</string>
+    <string name="campus_map_cards">シーンカード</string>
+    <string name="campus_map_show_navigation">タブバーを表示</string>
+    <string name="campus_map_gate">学園正門</string>
+    <string name="campus_map_courtyard">中庭</string>
+    <string name="campus_map_teaching">校舎</string>
+    <string name="campus_map_practice">レッスン棟</string>
+    <string name="campus_map_venue">ライブ会場</string>
+    <string name="campus_map_render">シーンプレビュー</string>
+    <string name="campus_map_render_time">%1$sのプレビュー</string>
+    <string name="campus_map_explore">探索する</string>
+    <string name="campus_map_preview">シーンを見る</string>
+    <string name="campus_map_unavailable">現在この場所には入れません</string>
+    <string name="campus_map_choose_place">場所を選択</string>
+    <string name="campus_map_choose_view">アングル切替</string>
+    <string name="campus_map_auto_view">時刻に合わせて選択</string>
+    <string name="campus_map_clock_value">シーン時刻 %1$s</string>
+    <string name="campus_map_season">季節を選択</string>
+    <string name="campus_map_season_spring">春</string>
+    <string name="campus_map_season_summer">夏</string>
+    <string name="campus_map_season_autumn">秋</string>
+    <string name="campus_map_season_winter">冬</string>
+    <string name="campus_map_season_automatic">ワールドの日付に合わせる</string>
+    <string name="campus_map_manage_world">ワールド管理</string>
+</resources>

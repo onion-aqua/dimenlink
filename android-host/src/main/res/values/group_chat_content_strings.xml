@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="group_chat_content_empty">群里还没有消息</string>
+    <string name="group_chat_content_mention">提及群成员</string>
+    <string name="group_chat_content_waiting">正在等待群成员回复…</string>
+    <string name="group_chat_content_replying">%1$s 正在回复…</string>
+    <string name="group_chat_content_quiet">本轮没有角色接话</string>
+    <string name="group_chat_content_reply_error">本轮回复加载失败</string>
+    <string name="group_chat_content_history_error">无法读取群聊记录</string>
+    <string name="group_chat_content_limit">每条消息最多 %1$d 个字符</string>
+</resources>
