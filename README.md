@@ -1,6 +1,6 @@
 # 次元通信 · DimenLink
 
-次元通信的 Android 客户端与 Unity 演出层。精简版可独立安装，使用原生聊天、设置和角色卡界面。要在地图中进入 3D 场景，需在本地配置自己的模型、材质、动作和场景数据。[下载精简版 APK](dist/dimenlink-minimal-debug.apk) · [资源配置与场景示例](docs/资源配置.md)
+次元通信的 Android 客户端与 Unity 演出层。精简版可独立安装，使用原生聊天、设置和角色卡界面。要在地图中进入 3D 场景，需在本地配置自己的模型、材质、动作和场景数据。[下载 0.1 β 精简版 APK](https://github.com/onion-aqua/dimenlink/releases/download/v0.1-beta/dimenlink-minimal-0.1-beta.apk) · [资源配置与场景示例](docs/资源配置.md)
 
 ## 构建 Android 客户端
 
