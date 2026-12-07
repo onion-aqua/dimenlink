@@ -32,7 +32,9 @@ namespace Campus.Showcase.Editor
             }
 
             var materials = new Dictionary<string, Material>();
-            var lit = Shader.Find("Universal Render Pipeline/Lit");
+            const string litShaderPath = "Packages/com.unity.render-pipelines.universal/Shaders/Lit.shader";
+            context.DependsOnArtifact(litShaderPath);
+            var lit = AssetDatabase.LoadAssetAtPath<Shader>(litShaderPath);
             foreach (var item in ((JObject)source["materials"]).Properties())
             {
                 var data = item.Value;

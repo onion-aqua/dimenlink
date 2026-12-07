@@ -3,6 +3,7 @@ using System.Collections;
 using System.Collections.Generic;
 using System.Linq;
 using Campus.Showcase;
+using Newtonsoft.Json.Linq;
 using UnityEngine;
 
 namespace Campus.Story
@@ -417,6 +418,7 @@ namespace Campus.Story
                 finished(StoryPlayerState.Failed, "偶遇剧本与当前人物或回合类型不一致。");
                 return true;
             }
+            AddPracticePerformance(script, speaker);
             if (!string.IsNullOrEmpty(speech?.Id))
             {
                 var lines = script.Nodes.Where(node => node.Type == "dialogue").ToArray();
@@ -433,6 +435,72 @@ namespace Campus.Story
             SpeakingSlotId = binding.ActorSlotId;
             beat = StartCoroutine(PlayBeat(script, directory, dialogue, performance, finished, binding, speech?.Report));
             return true;
+        }
+
+        void AddPracticePerformance(StoryScript script, StoryActor speaker)
+        {
+            if (script == null || speaker == null || string.IsNullOrEmpty(practiceType) || script.Tracks == null)
+                return;
+            if (script.Tracks.Any(track => track != null && track.ActorSlotId == speaker.SlotId &&
+                    track.Events != null && track.Events.Any(item => item != null &&
+                        (item.Operation == "story_practice" ||
+                         item.SourceAssetId?.StartsWith("mot_lesson_", StringComparison.Ordinal) == true))))
+                return;
+
+            string motionId = practiceType switch
+            {
+                "da" => "mot_lesson_chr_cmmn_cmmn-ex-idle-a-001_lp",
+                "ex" => "mot_lesson_chr_cmmn_cmmn-ex-idle-c-001_lp",
+                "vo" => "mot_lesson_chr_cmmn_cmmn-vo-idle-001_lp",
+                "vi" => "mot_lesson_chr_cmmn_cmmn-vi-idle-ac-001_in",
+                _ => null
+            };
+            var clip = string.IsNullOrEmpty(motionId)
+                ? null : Resources.Load<AnimationClip>(PracticePath + motionId);
+            if (clip == null) return;
+
+            double duration = script.Nodes == null ? 0 : script.Nodes
+                .Where(node => node != null)
+                .Select(node => node.SourceTimeSeconds + node.DurationSeconds.GetValueOrDefault())
+                .DefaultIfEmpty(0)
+                .Max();
+            bool loop = clip.isLooping;
+            if (loop) duration = Math.Max(duration, clip.length);
+            else duration = clip.length;
+
+            string eventId = script.ScriptId + ":practice:" + motionId;
+            script.Tracks.Add(new StoryTrack
+            {
+                TrackId = eventId,
+                Type = "actor_behavior",
+                ActorSlotId = speaker.SlotId,
+                Events = new List<StoryEvent>
+                {
+                    new StoryEvent
+                    {
+                        EventId = eventId,
+                        SourceAssetId = motionId,
+                        Operation = "story_practice",
+                        StartSeconds = 0,
+                        DurationSeconds = duration,
+                        Loop = loop,
+                        Data = new JObject
+                        {
+                            ["encounterPractice"] = true,
+                            ["returnToIdle"] = true
+                        },
+                        Source = new StorySourceReference
+                        {
+                            RawCommand = "encounterPractice",
+                            BranchScope = "root"
+                        }
+                    }
+                }
+            });
+            // The in-memory encounter extension is intentionally a new revision. Packaged audio
+            // remains keyed by its original event IDs and is unaffected by the added motion.
+            script.ScriptRevision = null;
+            Debug.Log($"ENCOUNTER_PRACTICE_STORY actor={speaker.CharacterId} scene={practiceType} motion={motionId} duration={duration:F3}");
         }
 
         IEnumerator PlayBeat(StoryScript script, string directory, Action<StoryNode> dialogue,

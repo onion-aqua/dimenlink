@@ -390,6 +390,8 @@ namespace Campus.Story
                     if (actor == null) return MissingActor();
                     actor.Reactions.ReturnStoryBodyToIdle();
                     return Done();
+                case "actor_behavior" when encounter && performance.Operation == "story_practice":
+                    return PracticeMotionEvent(actor, performance, start, time);
                 case "actor_behavior" when performance.Operation == "story_gaze":
                     if (actor == null) return MissingActor();
                     actor.Reactions.SampleStoryPerformance(time);
@@ -510,6 +512,32 @@ namespace Campus.Story
                       $"slot={actor?.ActorSlotId} event={performance.EventId}");
             return Done();
         }
+
+        StoryDispatchResult PracticeMotionEvent(StoryActorRuntime actor, StoryEvent performance,
+            double start, double time)
+        {
+            if (actor == null) return MissingActor();
+            string sourceId = performance.SourceAssetId;
+            var clip = string.IsNullOrEmpty(sourceId)
+                ? null : Resources.Load<AnimationClip>("StorySystem/EncounterPractice/" + sourceId);
+            if (clip == null)
+                return new(StoryDispatchStatus.Skipped, "练习动作资源不可用 " + sourceId);
+
+            bool loop = performance.Loop ?? clip.isLooping;
+            double duration = performance.DurationSeconds.GetValueOrDefault();
+            if (duration <= 0) duration = clip.length;
+            actor.Reactions.SampleStoryPerformance(time);
+            if (actor.Reactions.IsCurrentStoryBodyClip(clip, sourceId, performance.ClipInSeconds ?? 0,
+                    loop, 1, (bool?)performance.Data?["returnToIdle"] == true))
+                return new(StoryDispatchStatus.Skipped, "角色正在保持训练动作。");
+            if (!actor.Reactions.PlayStoryClip(clip, sourceId, false, start,
+                    performance.ClipInSeconds ?? 0, duration, performance.TransitionSeconds ?? .28,
+                    loop, 1, (bool?)performance.Data?["returnToIdle"] == true))
+                return new(StoryDispatchStatus.Failed, "角色无法播放练习动作 " + sourceId);
+            Debug.Log($"STORY_EVENT type=practice_motion id={sourceId} slot={actor.ActorSlotId} event={performance.EventId}");
+            return Done();
+        }
+
         public void Tick(double time)
         {
             if (!prepared) return;

@@ -11,7 +11,7 @@ using PlaneDefinition = Campus.Showcase.WardrobePlanarReflections.PlaneDefinitio
 
 namespace Campus.Showcase.Editor
 {
-    [ScriptedImporter(11, "classroomscene", 100)]
+    [ScriptedImporter(12, "classroomscene", 100)]
     public sealed class ClassroomModelImporter : ScriptedImporter
     {
         const string ShaderPath = "Assets/Showcase/Shaders/ClassroomSurface.shader";
